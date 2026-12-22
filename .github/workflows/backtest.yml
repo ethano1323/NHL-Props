@@ -1,5 +1,7 @@
 name: Props backtest
 on:
+  schedule:
+    - cron: "23 13 1 * *"          # 1st of each month: new prices, refit the anchor, refresh the report
   workflow_dispatch:
     inputs:
       refetch:
@@ -8,14 +10,16 @@ on:
         default: false
 permissions:
   contents: write
-concurrency: props-backtest
+concurrency:
+  group: props
+  cancel-in-progress: false
 jobs:
   backtest:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12", cache: pip }
       - name: Check repo layout
         run: |
@@ -31,8 +35,9 @@ jobs:
       - name: Save prices (kept even if a later step fails)
         run: |
           git config user.name "props-bot"; git config user.email "props-bot@users.noreply.github.com"
-          git add -A data reports; git diff --cached --quiet && exit 0
-          git commit -m "Update props data"; git pull --rebase -q; git push
+          git rm -r -q --cached --ignore-unmatch data/box data/projections.parquet
+          git add data/*.json data/props_2*.parquet reports; git diff --cached --quiet && exit 0
+          git commit -m "Update props data"; git pull --rebase --autostash -q; git push
       - name: 3. Projections
         run: python scripts/project.py
       - name: 4. Backtest + report
@@ -40,7 +45,8 @@ jobs:
       - name: Save results
         run: |
           git config user.name "props-bot"; git config user.email "props-bot@users.noreply.github.com"
-          git add -A data reports; git diff --cached --quiet && exit 0
-          git commit -m "Props backtest results"; git pull --rebase -q; git push
+          git rm -r -q --cached --ignore-unmatch data/box data/projections.parquet
+          git add data/*.json data/props_2*.parquet reports; git diff --cached --quiet && exit 0
+          git commit -m "Props backtest results"; git pull --rebase --autostash -q; git push
       - name: Show report
         run: cat reports/props_report.md >> "$GITHUB_STEP_SUMMARY"
