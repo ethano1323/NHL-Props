@@ -1,0 +1,46 @@
+name: Props backtest
+on:
+  workflow_dispatch:
+    inputs:
+      refetch:
+        description: "Re-download every ESPN prop price (normally leave off)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: props-backtest
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Check repo layout
+        run: |
+          for f in requirements.txt scripts/common.py scripts/fetch_box.py scripts/fetch_props.py scripts/project.py scripts/backtest.py; do
+            [ -f "$f" ] || { echo "::error::Missing file: $f  (upload it into that folder)"; exit 1; }
+          done
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: 1. Box scores
+        run: python scripts/fetch_box.py
+      - name: 2. ESPN prop prices
+        run: python scripts/fetch_props.py ${{ inputs.refetch && '--refetch' || '' }}
+      - name: Save prices (kept even if a later step fails)
+        run: |
+          git config user.name "props-bot"; git config user.email "props-bot@users.noreply.github.com"
+          git add -A data reports; git diff --cached --quiet && exit 0
+          git commit -m "Update props data"; git pull --rebase -q; git push
+      - name: 3. Projections
+        run: python scripts/project.py
+      - name: 4. Backtest + report
+        run: python scripts/backtest.py
+      - name: Save results
+        run: |
+          git config user.name "props-bot"; git config user.email "props-bot@users.noreply.github.com"
+          git add -A data reports; git diff --cached --quiet && exit 0
+          git commit -m "Props backtest results"; git pull --rebase -q; git push
+      - name: Show report
+        run: cat reports/props_report.md >> "$GITHUB_STEP_SUMMARY"
