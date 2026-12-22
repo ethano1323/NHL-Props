@@ -6,7 +6,15 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA, BOX, REPORTS = ROOT / "data", ROOT / "data" / "box", ROOT / "reports"
 for p in (DATA, BOX, REPORTS): p.mkdir(parents=True, exist_ok=True)
 
-SEASONS = [2022, 2023, 2024, 2025, 2026, 2027]          # 2027 = 2026-27
+import datetime as _dt, os as _os
+def now_utc():
+    f = _os.environ.get("PROPS_NOW")                       # testing: pretend it is this time (ISO, UTC)
+    return _dt.datetime.fromisoformat(f) if f else _dt.datetime.now(_dt.timezone.utc)
+CUR = now_utc().year + (now_utc().month >= 8)              # 2027 = 2026-27
+SEASONS = list(range(2022, CUR + 1))
+LAUNCH = "2026-12-22"           # first day of the live tracker; backtest bets before this date form the starting record
+LIVE_RULES = {"sav": dict(ev=.05, track=100), "blk": dict(ev=.05, track=50)}   # unders only, frozen Dec 21, 2026
+MAX_EV = .40                    # anything bigger is treated as a bad price, not an edge
 MARKETS = {"sog": "Shots on goal", "blk": "Blocked shots", "sav": "Goalie saves", "ast": "Assists",
            "pts": "Points", "ppp": "Power-play points", "goal": "Anytime goal"}
 ESPNBET_LAST = "2025-12-02"     # ESPN showed ESPN BET props through Dec 1, 2025, DraftKings after
@@ -44,3 +52,13 @@ def dec_to_american(d):
 
 logit = lambda p: np.log(p / (1 - p))
 sigmoid = lambda x: 1 / (1 + np.exp(-x))
+
+def prob_over_under(market, mu, alpha, line, ratios=None):
+    """(P over, P under); they don't sum to 1 on whole-number lines (push)."""
+    from scipy.stats import nbinom, norm
+    fl = np.floor(line); whole = line % 1 == 0
+    if market == "sav":
+        R = np.asarray(ratios); h = .02
+        return norm.cdf((R - (fl + .5) / mu) / h).mean(), norm.cdf(((fl + .5 - whole) / mu - R) / h).mean()
+    r, p = 1 / alpha, 1 / (1 + alpha * mu)
+    return nbinom.sf(fl, r, p), nbinom.cdf(fl - whole, r, p)

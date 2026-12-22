@@ -9,7 +9,6 @@ from scipy.stats import nbinom, norm
 from common import *
 WARMUP = 700            # props needed in a market before its first bet
 RULES = [("EV3", "a", .03), ("EV5", "a", .05), ("EV8", "a", .08), ("EV12", "a", .12), ("PURE10", "p", .10)]
-MAX_EV = .40            # anything bigger is treated as a bad price, not an edge
 
 # ---------- load + match players
 files = sorted(DATA.glob("props_2*.parquet"))
@@ -75,6 +74,11 @@ for (mk, ow), z in B.groupby(["market", "oneway"]):
         if len(tr) < WARMUP: continue
         b = fit_anchor(tr.q.to_numpy(), tr.pm.to_numpy(), tr.y.to_numpy(), .5 if ow else .10); b[1] = np.clip(b[1], 0, 1); W[mk + ("_oneway" if ow else "")] = b
         te = z.index[z.month == mo]; lq = logit(B.q[te]); B.loc[te, "pa"] = sigmoid(lq + b[0] + b[1] * (logit(B.pm[te]) - lq))
+
+THIS_MONTH = now_utc().strftime("%Y-%m"); LIVE = {}      # anchors for the live site: everything before this month
+for mk in LIVE_RULES:
+    tr = B[(B.market == mk) & ~B.oneway & B.y.notna() & (B.month < THIS_MONTH)]
+    LIVE[mk] = [float(x) for x in fit_anchor(tr.q.to_numpy(), tr.pm.to_numpy(), tr.y.to_numpy())]; LIVE[mk][1] = min(max(LIVE[mk][1], 0), 1)
 
 # ---------- bets
 def settle(z, side):
@@ -164,5 +168,11 @@ o += ["## 7. Projection accuracy", "", md([[MARKETS[k.split("_")[0]], k.split("_
 (REPORTS / "props_report.md").write_text("\n".join(o))
 keep = ["game_date", "era", "game_id", "team", "opp", "player", "market", "side", "line", "dec", "mu", "q", "pm", "pa", "ev_a", "ev_p", "actual", "pl"]
 C[(C.ev_a.between(.03, MAX_EV)) | (C.ev_p.between(.10, MAX_EV))][keep].to_csv(REPORTS / "props_bets.csv.gz", index=False, float_format="%.4f")
+base = {}
+for mk, r in LIVE_RULES.items():
+    z = C[(C.market == mk) & (C.side == "under") & C.ev_a.between(r["ev"], MAX_EV) & (C.game_date < LAUNCH)]
+    fall24 = z.game_date.between("2024-10-01", "2025-01-14")
+    base[mk] = {k: stats(q) for k, q in dict(all=z, espnbet=z[z.provider != 100], dk=z[z.provider == 100], ex_fall24=z[~fall24]).items()}
+(DATA / "live_model.json").write_text(json.dumps(dict(month=THIS_MONTH, anchors=LIVE, base=base), indent=1, default=float))
 (DATA / "backtest.json").write_text(json.dumps(dict(verdict=head, anchors={k: [float(x) for x in v] for k, v in W.items()}, health=health, rules=tests), default=float))
 print("\n".join(o[:14]))

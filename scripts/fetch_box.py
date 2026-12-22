@@ -10,6 +10,7 @@ def get(kind, y):
     out = BOX / f"raw_{kind}_{y}.parquet"
     if LOCAL:
         shutil.copy(f"{LOCAL}/{FILES[kind].split('/')[1]}_{y}.parquet", out); return out
+    if y < CUR and out.exists(): return out                 # finished seasons never change
     for k in range(4):
         try:
             r = requests.get(f"{BASE}/{FILES[kind]}_{y}.parquet", timeout=90)
