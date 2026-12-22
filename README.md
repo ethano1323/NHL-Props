@@ -1,62 +1,69 @@
-# NHL Props, Phase 1: backtest (v0.1)
+# NHL Props, v1.0: live site (saves and blocked-shot unders)
 
-One GitHub run answers: **which NHL prop markets, if any, can be beaten?** It is free, with no API keys. No website gets built until a market passes.
+Two bets only, the two markets that passed the backtest and the audit: **goalie saves under** and **blocked shots under**. Paper mode until each one proves itself live.
 
-## Setup (about 10 minutes, then one run)
+## Upgrading from v0.1 (about 10 minutes)
 
-1. **Create the repo.** GitHub → **New repository** → name it `NHL-Props` → **Public** → Create.
-2. **Upload.** Unzip, then **Add file → Upload files** → drag in `README.md`, `requirements.txt`, `.gitignore`, and the `scripts` and `tests` folders → **Commit**.
-3. **Add the workflow.** `.github` usually won't drag in, so: **Add file → Create new file** → name it `.github/workflows/backtest.yml` → paste the contents of `backtest.yml` → **Commit**.
-4. **Permissions.** **Settings → Actions → General → Workflow permissions → Read and write → Save.**
-5. **Run it.** **Actions → Props backtest → Run workflow** → leave the box unticked → **Run**.
-6. **Read it.** Open `reports/props_report.md`. The same report is at the bottom of the run's page.
+1. **Upload.** Unzip, then **Add file → Upload files** → drag in `index.html`, `README.md` and the `scripts`, `tests` and `data` folders → **Commit**. They replace the old ones; your prices are kept.
+2. **Add the live workflow.** **Add file → Create new file** → name it `.github/workflows/live.yml` → paste the contents of `live.yml` → **Commit**.
+3. **Replace the backtest workflow.** Open `.github/workflows/backtest.yml` → ✏️ → select all → paste the new `backtest.yml` → **Commit**.
+4. **Turn on the site.** **Settings → Pages** → *Deploy from a branch* → `main` / `(root)` → Save. The address is `https://<your-username>.github.io/NHL-Props/`.
+5. **Discord.** New channel `nhl-props` → ⚙ → **Integrations → Webhooks → New Webhook → Copy URL**. In the repo: **Settings → Secrets and variables → Actions → New repository secret** → `DISCORD_WEBHOOK_URL` → paste.
+6. **First run.** **Actions → Props live → Run workflow** (about 2 minutes). After that it runs by itself.
+7. **Optional.** Site → **Settings**: unit size, sync and ↻ Refresh. Your NHL-Edge token works if you add this repo to it.
 
-**Send Claude:** the whole `props_report.md`. If a step fails, send the last 15 lines of its log.
+## Your night
 
-## What gets tested
+1. About an hour before puck drop, check Discord (**Final prices before puck drop**) or the **Plays** tab.
+2. **Saves:** confirm the goalie is starting.
+3. Find **the bet-at price or better** at any of your books. If the book has a different line, use that line's own price on the card.
+   - Taking only some? Go down the list from #1. At DraftKings, plays ranked #1–8 returned +12.6% (491 bets) in the backtest and #9 or lower returned −3.6% (116).
+4. **Save bet** with your line and price, or **Skip…**. Grading is automatic the next morning.
 
-| Market | Sides | Prices available |
+## Rules (frozen Dec 21, 2026)
+
+| | |
+|---|---|
+| Bet | Under, EV ≥ 5% at DraftKings' price (from ESPN), 1u |
+| Limit | None. Every qualifying play shows and counts, ranked by edge. ★ = nightly top 8, tracked separately |
+| Faded | The edge disappeared before puck drop. Not counted |
+| Graded at | The last DraftKings price seen before puck drop |
+| Void | Goalie doesn't start, or skater doesn't play |
+| PAPER → LIVE | Tracker profitable over 100 saves plays / 50 blocked-shot plays, **and** DraftKings backtest + tracker z ≥ 2.0. Each market on its own |
+
+## Backtest record
+
+| | Saves under | Blocked shots under |
 |---|---|---|
-| Blocked shots, saves, assists, points | Over and under | Both eras |
-| Shots on goal | Over and under | Mostly from fall 2025 |
-| Power-play points, anytime goal | Over and under at ESPN BET, over only at DraftKings | Both eras |
+| All | +12.3% ± 2.4 (1,449 bets) | +11.2% ± 3.1 (1,290) |
+| Without fall 2024 | +8.4% ± 4.4 (457) | +10.0% ± 3.4 (1,096) |
+| DraftKings, Apr–Dec 2026 | +9.3% ± 5.3 (314) | +9.4% ± 6.1 (294) |
 
-| Era | Dates | Book |
-|---|---|---|
-| ESPN BET 2024-25 | Feb 22, 2024 – Jun 2025 | ESPN BET (now theScore Bet) |
-| ESPN BET fall 2025 | Oct – Dec 1, 2025 | ESPN BET |
-| *Gap* | Dec 2, 2025 – Apr 15, 2026 | ESPN has no props |
-| DraftKings 2026 | Apr 16, 2026 – yesterday | DraftKings |
+Expect less than this live. The 5% cutoff was picked after seeing these results, and in fall 2024 ESPN BET's saves lines ran 1–2 saves too high, which has since been fixed.
+
+**Left out:** assists under (+7.3%, but only +2.8% without its 5 best players), shots on goal, points, power-play points and goals (no edge).
 
 ## How it works
 
 ```
-Projection  = Poisson regression on ice time, per-minute rate (long + recent form), opponent allowed by position,
-              rink scoring habits, league level, home ice and back-to-backs. Fitted on earlier seasons only, then
-              corrected daily for league-wide drift. Saves use opponent shots x own shots allowed x goalie save %.
-Probability = negative binomial (saves: the real spread of past results around the projection)
-Anchored    = no-vig line, moved toward the model by a weight refitted monthly on earlier months only
-Bet         = anchored EV of 3 / 5 / 8 / 12%+, or model-only EV of 10%+. 1u each, at ESPN's last price
+Projection = Poisson regression on box scores from before today: ice time, per-minute rate, opponent, rink, home ice,
+             back-to-backs, league level; corrected daily for league-wide drift
+Anchor     = DraftKings' no-vig line, moved 63% (saves) / 49% (blocks) of the way to the projection. Refit on the 1st of each month
+EV         = chance of the under x price - 1
 ```
 
-**PROVEN** = profitable at ESPN BET *and* DraftKings, 300+ bets, z ≥ 2.5. **PROMISING** = profitable at both, z ≥ 1.5.
-
-## Known limits
-
-- **One book's price.** Real results with seven books to shop should be somewhat better. The report doesn't assume that.
-- **Last prices only.** ESPN's 2024-25 *opening* prices contain in-game odds, so they are never used. Section 6 checks the last prices for the same problem.
-- **Starting goalies and lineups** are taken as known, since you bet close to puck drop.
-- **Not in the model yet:** power-play role, linemates, injuries to teammates, game totals.
+`live.yml` runs every 30 minutes from about 8 AM to 10:40 PM CT. `backtest.yml` runs on the 1st of each month: it adds new prices, refits the anchor and refreshes `reports/props_report.md`. The rules don't change.
 
 ## Troubleshooting
 
 | Problem | Fix |
 |---|---|
-| Fails at **Check repo layout** | The message names the missing file. Upload it into that folder. |
-| **STOPPED: ESPN didn't answer** | Run it again later. Finished dates are kept. |
-| Warning: *N dates failed* | Run it again; it only fetches what's missing. |
-| Fails at **Save prices** (403) | Redo step 4. |
+| Site says *data/site.json not found* | Do step 6, and check Pages is on. |
+| **data/live_model.json is missing** | Upload the `data` folder from the zip, or run *Props backtest* once. |
+| **STOPPED: ESPN didn't answer** | The next run tries again. |
+| ⚠ *Box scores stop at …* | The free box-score source is behind. Bet lightly until it clears. |
+| Fails at **Save** (403) | **Settings → Actions → General → Workflow permissions → Read and write.** |
 
-Offline tests: `python tests/test_espn_reader.py`. `tests/mock_props.py` writes FAKE prices into `data/`; never run it in your repo.
+Tests: `python tests/replay.py` (live job vs. backtest on real nights), `python tests/night.py 2026-10-15` (a full evening), `python tests/test_espn_reader.py`.
 
 Data: NHL box scores via [sportsdataverse-data](https://github.com/sportsdataverse/sportsdataverse-data), ESPN prop prices. For entertainment and research, not financial advice.
