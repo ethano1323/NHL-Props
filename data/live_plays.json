@@ -31,7 +31,7 @@
 ],
 "updated": "2026-12-22T22:05Z"
 },
-"result": null,
+"result": "W",
 "counted": true,
 "last": {
 "ts": "2026-12-22T14:25-06:00",
@@ -58,7 +58,9 @@
 "ok": true,
 "unclear": false,
 "status": "play",
-"rank": 1
+"rank": 1,
+"actual": 0.0,
+"profit": 1.2999999999999998
 },
 "401892988:sav:8485545": {
 "key": "401892988:sav:8485545",
@@ -92,7 +94,7 @@
 ],
 "updated": "2026-12-22T17:55Z"
 },
-"result": null,
+"result": "W",
 "counted": true,
 "last": {
 "ts": "2026-12-22T14:25-06:00",
@@ -119,7 +121,9 @@
 "ok": true,
 "unclear": false,
 "status": "play",
-"rank": 2
+"rank": 2,
+"actual": 21.0,
+"profit": 0.8
 },
 "401892993:blk:8481605": {
 "key": "401892993:blk:8481605",
@@ -153,7 +157,7 @@
 ],
 "updated": "2026-12-22T22:22Z"
 },
-"result": null,
+"result": "W",
 "counted": true,
 "last": {
 "ts": "2026-12-22T18:46-06:00",
@@ -180,6 +184,8 @@
 "ok": true,
 "unclear": false,
 "status": "play",
-"rank": 3
+"rank": 3,
+"actual": 1.0,
+"profit": 0.9523809523809523
 }
 }
