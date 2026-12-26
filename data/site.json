@@ -1,8 +1,11 @@
 {
-"updated": "2026-12-25T17:58-06:00",
-"today": "2026-12-25",
+"updated": "2026-12-25T23:40-06:00",
+"today": "2026-12-26",
 "box_latest": "2026-12-22",
-"warnings": [],
+"warnings": [
+"Box scores stop at 2026-12-22. Projections may be stale, so be careful tonight.",
+"DraftKings hasn't posted saves or blocked-shot props yet."
+],
 "unmatched": [],
 "top": 8,
 "rules": {
@@ -116,7 +119,78 @@
 }
 },
 "model_month": "2026-12",
-"games": [],
+"games": [
+{
+"id": "401892994",
+"start": "2026-12-26T23:00:00+00:00",
+"away": "TBL",
+"home": "FLA",
+"props": 0
+},
+{
+"id": "401892995",
+"start": "2026-12-27T00:00:00+00:00",
+"away": "NYI",
+"home": "BOS",
+"props": 0
+},
+{
+"id": "401892996",
+"start": "2026-12-27T00:00:00+00:00",
+"away": "NJD",
+"home": "BUF",
+"props": 0
+},
+{
+"id": "401892997",
+"start": "2026-12-27T00:00:00+00:00",
+"away": "TOR",
+"home": "MTL",
+"props": 0
+},
+{
+"id": "401892999",
+"start": "2026-12-27T00:00:00+00:00",
+"away": "PIT",
+"home": "CAR",
+"props": 0
+},
+{
+"id": "401893000",
+"start": "2026-12-27T00:00:00+00:00",
+"away": "DET",
+"home": "NSH",
+"props": 0
+},
+{
+"id": "401893001",
+"start": "2026-12-27T00:00:00+00:00",
+"away": "WPG",
+"home": "MIN",
+"props": 0
+},
+{
+"id": "401892998",
+"start": "2026-12-27T01:00:00+00:00",
+"away": "CBJ",
+"home": "WSH",
+"props": 0
+},
+{
+"id": "401893002",
+"start": "2026-12-27T03:00:00+00:00",
+"away": "VAN",
+"home": "CGY",
+"props": 0
+},
+{
+"id": "401893004",
+"start": "2026-12-27T03:00:00+00:00",
+"away": "VGK",
+"home": "SJS",
+"props": 0
+}
+],
 "props": [],
 "plays": [
 {
