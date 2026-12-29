@@ -1,11 +1,11 @@
 {
-"updated": "2026-12-29T00:56-06:00",
+"updated": "2026-12-29T15:12-06:00",
 "today": "2026-12-29",
-"box_latest": "2026-12-27",
-"warnings": [
-"DraftKings hasn't posted saves or blocked-shot props yet."
+"box_latest": "2026-12-28",
+"warnings": [],
+"unmatched": [
+"Eric Comrie"
 ],
-"unmatched": [],
 "top": 8,
 "rules": {
 "sav": {
@@ -124,74 +124,1465 @@
 "start": "2026-12-30T00:00:00+00:00",
 "away": "CBJ",
 "home": "MTL",
-"props": 0
+"props": 4
 },
 {
 "id": "401893020",
 "start": "2026-12-30T00:00:00+00:00",
 "away": "DAL",
 "home": "OTT",
-"props": 0
+"props": 3
 },
 {
 "id": "401893021",
 "start": "2026-12-30T00:00:00+00:00",
 "away": "NSH",
 "home": "TBL",
-"props": 0
+"props": 4
 },
 {
 "id": "401893022",
 "start": "2026-12-30T00:00:00+00:00",
 "away": "DET",
 "home": "NYR",
-"props": 0
+"props": 2
 },
 {
 "id": "401893023",
 "start": "2026-12-30T00:00:00+00:00",
 "away": "CAR",
 "home": "PIT",
-"props": 0
+"props": 7
 },
 {
 "id": "401893024",
 "start": "2026-12-30T01:00:00+00:00",
 "away": "VGK",
 "home": "CHI",
-"props": 0
+"props": 4
 },
 {
 "id": "401893025",
 "start": "2026-12-30T01:00:00+00:00",
 "away": "SJS",
 "home": "CGY",
-"props": 0
+"props": 6
 },
 {
 "id": "401893026",
 "start": "2026-12-30T02:00:00+00:00",
 "away": "STL",
 "home": "COL",
-"props": 0
+"props": 1
 },
 {
 "id": "401893028",
 "start": "2026-12-30T02:40:00+00:00",
 "away": "PHI",
 "home": "SEA",
-"props": 0
+"props": 4
 },
 {
 "id": "401893029",
 "start": "2026-12-30T03:00:00+00:00",
 "away": "TOR",
 "home": "ANA",
-"props": 0
+"props": 1
 }
 ],
-"props": [],
+"props": [
+{
+"game_id": 401893021,
+"player_id": 8474600.0,
+"name": "Roman Josi",
+"market": "blk",
+"line": 1.5,
+"dec_under": 2.4,
+"updated": "2026-12-29T22:35Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "NSH",
+"opp": "TBL",
+"game": "NSH @ TBL",
+"mu": 1.5116553833771844,
+"q_under": 0.3846153846153846,
+"p_under": 0.4857185089569376,
+"ev": 0.16572442149665023,
+"bet_at": "+116",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+454"
+},
+{
+"line": 2.5,
+"bet_at": "-241"
+}
+],
+"key": "401893021:blk:8474600",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893029,
+"player_id": 8480843.0,
+"name": "Lukas Dostal",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.8,
+"updated": "2026-12-29T22:26Z",
+"start": "2026-12-30T03:00:00+00:00",
+"team": "ANA",
+"opp": "TOR",
+"game": "TOR @ ANA",
+"mu": 21.01276681432284,
+"q_under": 0.5147058823529412,
+"p_under": 0.5916064054541708,
+"ev": 0.06489152981750745,
+"bet_at": "-129",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+102"
+},
+{
+"line": 23.5,
+"bet_at": "-171"
+}
+],
+"key": "401893029:sav:8480843",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893024,
+"player_id": 8474013.0,
+"name": "Ian Cole",
+"market": "blk",
+"line": 1.5,
+"dec_under": 2.0,
+"updated": "2026-12-29T21:56Z",
+"start": "2026-12-30T01:00:00+00:00",
+"team": "CHI",
+"opp": "VGK",
+"game": "VGK @ CHI",
+"mu": 1.4993877035339855,
+"q_under": 0.46153846153846156,
+"p_under": 0.52777753616963,
+"ev": 0.05555507233925994,
+"bet_at": "-101",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+385"
+},
+{
+"line": 2.5,
+"bet_at": "-280"
+}
+],
+"key": "401893024:blk:8474013",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893028,
+"player_id": 8476457.0,
+"name": "Adam Larsson",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.9090909090909092,
+"updated": "2026-12-29T22:06Z",
+"start": "2026-12-30T02:40:00+00:00",
+"team": "SEA",
+"opp": "PHI",
+"game": "PHI @ SEA",
+"mu": 1.4236318338153588,
+"q_under": 0.4852941176470589,
+"p_under": 0.5517469798749955,
+"ev": 0.05333514339771872,
+"bet_at": "-111",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+353"
+},
+{
+"line": 2.5,
+"bet_at": "-309"
+}
+],
+"key": "401893028:blk:8476457",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893025,
+"player_id": 8478136.0,
+"name": "Jake Middleton",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.8333333333333335,
+"updated": "2026-12-29T22:32Z",
+"start": "2026-12-30T01:00:00+00:00",
+"team": "CGY",
+"opp": "SJS",
+"game": "SJS @ CGY",
+"mu": 1.3399180466523943,
+"q_under": 0.5,
+"p_under": 0.5728000522072074,
+"ev": 0.05013342904654694,
+"bet_at": "-120",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+328"
+},
+{
+"line": 2.5,
+"bet_at": "-339"
+}
+],
+"key": "401893025:blk:8478136",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893025,
+"player_id": 8481692.0,
+"name": "Dustin Wolf",
+"market": "sav",
+"line": 24.5,
+"dec_under": 1.9523809523809523,
+"updated": "2026-12-29T19:57Z",
+"start": "2026-12-30T01:00:00+00:00",
+"team": "CGY",
+"opp": "SJS",
+"game": "SJS @ CGY",
+"mu": 23.90262489054836,
+"q_under": 0.4753937007874015,
+"p_under": 0.5342974805615404,
+"ev": 0.043152223953483615,
+"bet_at": "-104",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+124"
+},
+{
+"line": 25.5,
+"bet_at": "-132"
+}
+],
+"key": "401893025:sav:8481692",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893021,
+"player_id": 8482482.0,
+"name": "Adam Wilsby",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.6896551724137931,
+"updated": "2026-12-29T22:35Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "NSH",
+"opp": "TBL",
+"game": "NSH @ TBL",
+"mu": 1.211983593889111,
+"q_under": 0.5420560747663552,
+"p_under": 0.6154294613542732,
+"ev": 0.03986357263308249,
+"bet_at": "-142",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+282"
+},
+{
+"line": 2.5,
+"bet_at": "-407"
+}
+],
+"key": "401893021:blk:8482482",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893019,
+"player_id": 8482982.0,
+"name": "Jet Greaves",
+"market": "sav",
+"line": 24.5,
+"dec_under": 1.8695652173913042,
+"updated": "2026-12-29T21:15Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "CBJ",
+"opp": "MTL",
+"game": "CBJ @ MTL",
+"mu": 23.699121269435405,
+"q_under": 0.5,
+"p_under": 0.5516208836887506,
+"ev": 0.031291217331142374,
+"bet_at": "-111",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+115"
+},
+{
+"line": 25.5,
+"bet_at": "-141"
+}
+],
+"key": "401893019:sav:8482982",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893023,
+"player_id": 8480336.0,
+"name": "Sean Walker",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.9090909090909092,
+"updated": "2026-12-29T22:34Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "CAR",
+"opp": "PIT",
+"game": "CAR @ PIT",
+"mu": 1.5090978590924784,
+"q_under": 0.4852941176470589,
+"p_under": 0.5383588285836983,
+"ev": 0.027775945477969577,
+"bet_at": "-105",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+369"
+},
+{
+"line": 2.5,
+"bet_at": "-289"
+}
+],
+"key": "401893023:blk:8480336",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893023,
+"player_id": 8483703.0,
+"name": "Sergei Murashov",
+"market": "sav",
+"line": 27.5,
+"dec_under": 1.8695652173913042,
+"updated": "2026-12-29T19:26Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "PIT",
+"opp": "CAR",
+"game": "CAR @ PIT",
+"mu": 26.660140739307344,
+"q_under": 0.5,
+"p_under": 0.5494966084039832,
+"ev": 0.027319746146577062,
+"bet_at": "-110",
+"alts": [
+{
+"line": 26.5,
+"bet_at": "+113"
+},
+{
+"line": 28.5,
+"bet_at": "-136"
+}
+],
+"key": "401893023:sav:8483703",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893025,
+"player_id": 8480727.0,
+"name": "Zach Whitecloud",
+"market": "blk",
+"line": 1.5,
+"dec_under": 2.0,
+"updated": "2026-12-29T22:32Z",
+"start": "2026-12-30T01:00:00+00:00",
+"team": "CGY",
+"opp": "SJS",
+"game": "SJS @ CGY",
+"mu": 1.6096273345289323,
+"q_under": 0.46153846153846156,
+"p_under": 0.5112061260438214,
+"ev": 0.02241225208764286,
+"bet_at": "+105",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+407"
+},
+{
+"line": 2.5,
+"bet_at": "-258"
+}
+],
+"key": "401893025:blk:8480727",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893023,
+"player_id": 8477845.0,
+"name": "Trevor van Riemsdyk",
+"market": "blk",
+"line": 1.5,
+"dec_under": 2.1,
+"updated": "2026-12-29T22:34Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "PIT",
+"opp": "CAR",
+"game": "CAR @ PIT",
+"mu": 1.701494799525633,
+"q_under": 0.43927648578811374,
+"p_under": 0.4866137904344544,
+"ev": 0.0218889599123544,
+"bet_at": "+116",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+446"
+},
+{
+"line": 2.5,
+"bet_at": "-233"
+}
+],
+"key": "401893023:blk:8477845",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893025,
+"player_id": 8476885.0,
+"name": "Jacob Trouba",
+"market": "blk",
+"line": 1.5,
+"dec_under": 2.0,
+"updated": "2026-12-29T22:33Z",
+"start": "2026-12-30T01:00:00+00:00",
+"team": "SJS",
+"opp": "CGY",
+"game": "SJS @ CGY",
+"mu": 1.6255164444573256,
+"q_under": 0.4579439252336449,
+"p_under": 0.5070496139674613,
+"ev": 0.014099227934922576,
+"bet_at": "+107",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+414"
+},
+{
+"line": 2.5,
+"bet_at": "-254"
+}
+],
+"key": "401893025:blk:8476885",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893023,
+"player_id": 8481527.0,
+"name": "Kaedan Korczak",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.7142857142857144,
+"updated": "2026-12-29T22:34Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "PIT",
+"opp": "CAR",
+"game": "CAR @ PIT",
+"mu": 1.3544634968660498,
+"q_under": 0.5384615384615384,
+"p_under": 0.5894967552719326,
+"ev": 0.010565866180455963,
+"bet_at": "-128",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+306"
+},
+{
+"line": 2.5,
+"bet_at": "-358"
+}
+],
+"key": "401893023:blk:8481527",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893019,
+"player_id": 8480865.0,
+"name": "Noah Dobson",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.8695652173913042,
+"updated": "2026-12-29T19:52Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "MTL",
+"opp": "CBJ",
+"game": "CBJ @ MTL",
+"mu": 1.534536682540692,
+"q_under": 0.490521327014218,
+"p_under": 0.5371326542040153,
+"ev": 0.004204527424898075,
+"bet_at": "-105",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+370"
+},
+{
+"line": 2.5,
+"bet_at": "-287"
+}
+],
+"key": "401893019:blk:8480865",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893028,
+"player_id": 8478435.0,
+"name": "Dan Vladar",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.8,
+"updated": "2026-12-29T20:22Z",
+"start": "2026-12-30T02:40:00+00:00",
+"team": "PHI",
+"opp": "SEA",
+"game": "PHI @ SEA",
+"mu": 21.819237461077055,
+"q_under": 0.5203045685279188,
+"p_under": 0.5567228387430625,
+"ev": 0.002101109737512541,
+"bet_at": "-113",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+116"
+},
+{
+"line": 23.5,
+"bet_at": "-147"
+}
+],
+"key": "401893028:sav:8478435",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893019,
+"player_id": 8482487.0,
+"name": "Jakub Dobes",
+"market": "sav",
+"line": 23.5,
+"dec_under": 1.9090909090909092,
+"updated": "2026-12-29T21:09Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "MTL",
+"opp": "CBJ",
+"game": "CBJ @ MTL",
+"mu": 23.271466689905115,
+"q_under": 0.4852941176470589,
+"p_under": 0.5236562356230993,
+"ev": -0.0002926410831740611,
+"bet_at": "+101",
+"alts": [
+{
+"line": 22.5,
+"bet_at": "+130"
+},
+{
+"line": 24.5,
+"bet_at": "-127"
+}
+],
+"key": "401893019:sav:8482487",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893024,
+"player_id": 8481519.0,
+"name": "Spencer Knight",
+"market": "sav",
+"line": 24.5,
+"dec_under": 1.9090909090909092,
+"updated": "2026-12-29T20:21Z",
+"start": "2026-12-30T01:00:00+00:00",
+"team": "CHI",
+"opp": "VGK",
+"game": "VGK @ CHI",
+"mu": 24.267657950154188,
+"q_under": 0.4852941176470589,
+"p_under": 0.5234206737324332,
+"ev": -0.0007423501471729432,
+"bet_at": "+101",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+129"
+},
+{
+"line": 25.5,
+"bet_at": "-126"
+}
+],
+"key": "401893024:sav:8481519",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893023,
+"player_id": 8483548.0,
+"name": "Brandon Bussi",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.8333333333333335,
+"updated": "2026-12-29T17:48Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "CAR",
+"opp": "PIT",
+"game": "CAR @ PIT",
+"mu": 21.98026095225855,
+"q_under": 0.5048923679060665,
+"p_under": 0.5440029968215253,
+"ev": -0.002661172493870212,
+"bet_at": "-108",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+122"
+},
+{
+"line": 23.5,
+"bet_at": "-139"
+}
+],
+"key": "401893023:sav:8483548",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893023,
+"player_id": 8481056.0,
+"name": "Spencer Stastney",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.4878048780487805,
+"updated": "2026-12-29T22:34Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "PIT",
+"opp": "CAR",
+"game": "CAR @ PIT",
+"mu": 1.121529556627459,
+"q_under": 0.6221740476927842,
+"p_under": 0.6699505501503649,
+"ev": -0.0032443034348229594,
+"bet_at": "-176",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+228"
+},
+{
+"line": 2.5,
+"bet_at": "-503"
+}
+],
+"key": "401893023:blk:8481056",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893028,
+"player_id": 8477948.0,
+"name": "Travis Sanheim",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.7407407407407407,
+"updated": "2026-12-29T22:07Z",
+"start": "2026-12-30T02:40:00+00:00",
+"team": "PHI",
+"opp": "SEA",
+"game": "PHI @ SEA",
+"mu": 1.4494344543581368,
+"q_under": 0.5286532951289398,
+"p_under": 0.56942681132214,
+"ev": -0.008775550661459963,
+"bet_at": "-118",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+328"
+},
+{
+"line": 2.5,
+"bet_at": "-326"
+}
+],
+"key": "401893028:blk:8477948",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893022,
+"player_id": 8481542.0,
+"name": "Moritz Seider",
+"market": "blk",
+"line": 2.5,
+"dec_under": 1.5714285714285714,
+"updated": "2026-12-29T20:19Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "DET",
+"opp": "NYR",
+"game": "DET @ NYR",
+"mu": 2.1575590523080157,
+"q_under": 0.588785046728972,
+"p_under": 0.6260096745766053,
+"ev": -0.016270511379620323,
+"bet_at": "-148",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+177"
+},
+{
+"line": 3.5,
+"bet_at": "-329"
+}
+],
+"key": "401893022:blk:8481542",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893020,
+"player_id": 8481581.0,
+"name": "Thomas Harley",
+"market": "blk",
+"line": 1.5,
+"dec_under": 2.0,
+"updated": "2026-12-29T20:07Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "DAL",
+"opp": "OTT",
+"game": "DAL @ OTT",
+"mu": 1.7843507723859147,
+"q_under": 0.46153846153846156,
+"p_under": 0.48666669951707053,
+"ev": -0.026666600965858933,
+"bet_at": "+116",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+445"
+},
+{
+"line": 2.5,
+"bet_at": "-230"
+}
+],
+"key": "401893020:blk:8481581",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893024,
+"player_id": 8477447.0,
+"name": "Shea Theodore",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.625,
+"updated": "2026-12-29T21:59Z",
+"start": "2026-12-30T01:00:00+00:00",
+"team": "VGK",
+"opp": "CHI",
+"game": "VGK @ CHI",
+"mu": 1.3945428429321607,
+"q_under": 0.5695364238410596,
+"p_under": 0.5984942855509418,
+"ev": -0.027446785979719612,
+"bet_at": "-133",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+294"
+},
+{
+"line": 2.5,
+"bet_at": "-365"
+}
+],
+"key": "401893024:blk:8477447",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893021,
+"player_id": 8477424.0,
+"name": "Juuse Saros",
+"market": "sav",
+"line": 25.5,
+"dec_under": 1.9523809523809523,
+"updated": "2026-12-29T21:50Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "NSH",
+"opp": "TBL",
+"game": "NSH @ TBL",
+"mu": 25.83413192050894,
+"q_under": 0.4753937007874015,
+"p_under": 0.497749954614493,
+"ev": -0.02820246956218031,
+"bet_at": "+111",
+"alts": [
+{
+"line": 24.5,
+"bet_at": "+141"
+},
+{
+"line": 26.5,
+"bet_at": "-113"
+}
+],
+"key": "401893021:sav:8477424",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893020,
+"player_id": 8479979.0,
+"name": "Jake Oettinger",
+"market": "sav",
+"line": 21.5,
+"dec_under": 1.9523809523809523,
+"updated": "2026-12-29T20:37Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "DAL",
+"opp": "OTT",
+"game": "DAL @ OTT",
+"mu": 21.88146877033077,
+"q_under": 0.4753937007874015,
+"p_under": 0.4932715371563493,
+"ev": -0.03694604650427047,
+"bet_at": "+113",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+150"
+},
+{
+"line": 22.5,
+"bet_at": "-116"
+}
+],
+"key": "401893020:sav:8479979",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893028,
+"player_id": 8475831.0,
+"name": "Philipp Grubauer",
+"market": "sav",
+"line": 23.5,
+"dec_under": 1.8333333333333335,
+"updated": "2026-12-29T21:17Z",
+"start": "2026-12-30T02:40:00+00:00",
+"team": "SEA",
+"opp": "PHI",
+"game": "PHI @ SEA",
+"mu": 23.413780976616383,
+"q_under": 0.5048923679060665,
+"p_under": 0.5250629525766805,
+"ev": -0.037384586942752374,
+"bet_at": "-100",
+"alts": [
+{
+"line": 22.5,
+"bet_at": "+130"
+},
+{
+"line": 24.5,
+"bet_at": "-128"
+}
+],
+"key": "401893028:sav:8475831",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893025,
+"player_id": 8477498.0,
+"name": "Darnell Nurse",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.7407407407407407,
+"updated": "2026-12-29T22:32Z",
+"start": "2026-12-30T01:00:00+00:00",
+"team": "SJS",
+"opp": "CGY",
+"game": "SJS @ CGY",
+"mu": 1.5839948025332837,
+"q_under": 0.5286532951289398,
+"p_under": 0.5490446610646742,
+"ev": -0.044255589998530076,
+"bet_at": "-110",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+351"
+},
+{
+"line": 2.5,
+"bet_at": "-296"
+}
+],
+"key": "401893025:blk:8477498",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893023,
+"player_id": 8476958.0,
+"name": "Jaccob Slavin",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.6896551724137931,
+"updated": "2026-12-29T22:34Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "CAR",
+"opp": "PIT",
+"game": "CAR @ PIT",
+"mu": 1.5686069569468004,
+"q_under": 0.5481788842784693,
+"p_under": 0.5611845939595881,
+"ev": -0.051791548137247734,
+"bet_at": "-115",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+335"
+},
+{
+"line": 2.5,
+"bet_at": "-309"
+}
+],
+"key": "401893023:blk:8476958",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893024,
+"player_id": 8475188.0,
+"name": "Brayden McNabb",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.8,
+"updated": "2026-12-29T21:59Z",
+"start": "2026-12-30T01:00:00+00:00",
+"team": "VGK",
+"opp": "CHI",
+"game": "VGK @ CHI",
+"mu": 1.6910907692148658,
+"q_under": 0.5147058823529412,
+"p_under": 0.5265991318588608,
+"ev": -0.05212156265405066,
+"bet_at": "-101",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+381"
+},
+{
+"line": 2.5,
+"bet_at": "-268"
+}
+],
+"key": "401893024:blk:8475188",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893019,
+"player_id": 8478851.0,
+"name": "Alexandre Carrier",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.9090909090909092,
+"updated": "2026-12-29T19:52Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "MTL",
+"opp": "CBJ",
+"game": "CBJ @ MTL",
+"mu": 1.821266292957871,
+"q_under": 0.4852941176470589,
+"p_under": 0.49384652949145225,
+"ev": -0.057202080061772964,
+"bet_at": "+113",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+431"
+},
+{
+"line": 2.5,
+"bet_at": "-235"
+}
+],
+"key": "401893019:blk:8478851",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893026,
+"player_id": 8475809.0,
+"name": "Scott Wedgewood",
+"market": "sav",
+"line": 21.5,
+"dec_under": 1.9090909090909092,
+"updated": "2026-12-29T21:22Z",
+"start": "2026-12-30T02:00:00+00:00",
+"team": "COL",
+"opp": "STL",
+"game": "STL @ COL",
+"mu": 22.029218055737548,
+"q_under": 0.4852941176470589,
+"p_under": 0.4903744463694397,
+"ev": -0.063830602385615,
+"bet_at": "+114",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+152"
+},
+{
+"line": 22.5,
+"bet_at": "-115"
+}
+],
+"key": "401893026:sav:8475809",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893022,
+"player_id": 8482193.0,
+"name": "Dylan Garand",
+"market": "sav",
+"line": 23.5,
+"dec_under": 1.7692307692307692,
+"updated": "2026-12-30T00:05Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "NYR",
+"opp": "DET",
+"game": "DET @ NYR",
+"mu": 23.653723035347916,
+"q_under": 0.5246062992125984,
+"p_under": 0.5225005017450255,
+"ev": -0.07557603537418567,
+"bet_at": "+101",
+"alts": [
+{
+"line": 22.5,
+"bet_at": "+131"
+},
+{
+"line": 24.5,
+"bet_at": "-126"
+}
+],
+"key": "401893022:sav:8482193",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893020,
+"player_id": 8476999.0,
+"name": "Linus Ullmark",
+"market": "sav",
+"line": 21.5,
+"dec_under": 1.8333333333333335,
+"updated": "2026-12-29T19:11Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "OTT",
+"opp": "DAL",
+"game": "DAL @ OTT",
+"mu": 21.994090934795384,
+"q_under": 0.5101214574898785,
+"p_under": 0.5012199444807292,
+"ev": -0.08109676845199643,
+"bet_at": "+109",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+145"
+},
+{
+"line": 22.5,
+"bet_at": "-119"
+}
+],
+"key": "401893020:sav:8476999",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893021,
+"player_id": 8483710.0,
+"name": "Dennis Hildeby",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.7692307692307692,
+"updated": "2026-12-29T19:36Z",
+"start": "2026-12-30T00:00:00+00:00",
+"team": "TBL",
+"opp": "NSH",
+"game": "NSH @ TBL",
+"mu": 23.269218636310306,
+"q_under": 0.5246062992125984,
+"p_under": 0.4959396237520962,
+"ev": -0.12256835797706056,
+"bet_at": "+112",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+146"
+},
+{
+"line": 23.5,
+"bet_at": "-116"
+}
+],
+"key": "401893021:sav:8483710",
+"started": false,
+"unclear": false
+}
+],
 "plays": [
+{
+"key": "401893029:sav:8480843",
+"date": "2026-12-29",
+"start": "2026-12-30T03:00:00+00:00",
+"game": "TOR @ ANA",
+"team": "ANA",
+"opp": "TOR",
+"player_id": 8480843,
+"name": "Lukas Dostal",
+"market": "sav",
+"first": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 22.5,
+"dec": 1.8,
+"price": "-125",
+"ev": 0.06489152981750745,
+"mu": 21.01276681432284,
+"p_under": 0.5916064054541708,
+"q_under": 0.5147058823529412,
+"bet_at": "-129",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+102"
+},
+{
+"line": 23.5,
+"bet_at": "-171"
+}
+],
+"updated": "2026-12-29T22:26Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 22.5,
+"dec": 1.8,
+"price": "-125",
+"ev": 0.06489152981750745,
+"mu": 21.01276681432284,
+"p_under": 0.5916064054541708,
+"q_under": 0.5147058823529412,
+"bet_at": "-129",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+102"
+},
+{
+"line": 23.5,
+"bet_at": "-171"
+}
+],
+"updated": "2026-12-29T22:26Z"
+},
+"ok": true,
+"unclear": false,
+"status": "play",
+"rank": 2
+},
+{
+"key": "401893028:blk:8476457",
+"date": "2026-12-29",
+"start": "2026-12-30T02:40:00+00:00",
+"game": "PHI @ SEA",
+"team": "SEA",
+"opp": "PHI",
+"player_id": 8476457,
+"name": "Adam Larsson",
+"market": "blk",
+"first": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 1.5,
+"dec": 1.9090909090909092,
+"price": "-110",
+"ev": 0.05333514339771872,
+"mu": 1.4236318338153588,
+"p_under": 0.5517469798749955,
+"q_under": 0.4852941176470589,
+"bet_at": "-111",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+353"
+},
+{
+"line": 2.5,
+"bet_at": "-309"
+}
+],
+"updated": "2026-12-29T22:06Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 1.5,
+"dec": 1.9090909090909092,
+"price": "-110",
+"ev": 0.05333514339771872,
+"mu": 1.4236318338153588,
+"p_under": 0.5517469798749955,
+"q_under": 0.4852941176470589,
+"bet_at": "-111",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+353"
+},
+{
+"line": 2.5,
+"bet_at": "-309"
+}
+],
+"updated": "2026-12-29T22:06Z"
+},
+"ok": true,
+"unclear": false,
+"status": "play",
+"rank": 4
+},
+{
+"key": "401893024:blk:8474013",
+"date": "2026-12-29",
+"start": "2026-12-30T01:00:00+00:00",
+"game": "VGK @ CHI",
+"team": "CHI",
+"opp": "VGK",
+"player_id": 8474013,
+"name": "Ian Cole",
+"market": "blk",
+"first": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 1.5,
+"dec": 2.0,
+"price": "+100",
+"ev": 0.05555507233925994,
+"mu": 1.4993877035339855,
+"p_under": 0.52777753616963,
+"q_under": 0.46153846153846156,
+"bet_at": "-101",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+385"
+},
+{
+"line": 2.5,
+"bet_at": "-280"
+}
+],
+"updated": "2026-12-29T21:56Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 1.5,
+"dec": 2.0,
+"price": "+100",
+"ev": 0.05555507233925994,
+"mu": 1.4993877035339855,
+"p_under": 0.52777753616963,
+"q_under": 0.46153846153846156,
+"bet_at": "-101",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+385"
+},
+{
+"line": 2.5,
+"bet_at": "-280"
+}
+],
+"updated": "2026-12-29T21:56Z"
+},
+"ok": true,
+"unclear": false,
+"status": "play",
+"rank": 3
+},
+{
+"key": "401893025:blk:8478136",
+"date": "2026-12-29",
+"start": "2026-12-30T01:00:00+00:00",
+"game": "SJS @ CGY",
+"team": "CGY",
+"opp": "SJS",
+"player_id": 8478136,
+"name": "Jake Middleton",
+"market": "blk",
+"first": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 1.5,
+"dec": 1.8333333333333335,
+"price": "-120",
+"ev": 0.05013342904654694,
+"mu": 1.3399180466523943,
+"p_under": 0.5728000522072074,
+"q_under": 0.5,
+"bet_at": "-120",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+328"
+},
+{
+"line": 2.5,
+"bet_at": "-339"
+}
+],
+"updated": "2026-12-29T22:32Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 1.5,
+"dec": 1.8333333333333335,
+"price": "-120",
+"ev": 0.05013342904654694,
+"mu": 1.3399180466523943,
+"p_under": 0.5728000522072074,
+"q_under": 0.5,
+"bet_at": "-120",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+328"
+},
+{
+"line": 2.5,
+"bet_at": "-339"
+}
+],
+"updated": "2026-12-29T22:32Z"
+},
+"ok": true,
+"unclear": false,
+"status": "play",
+"rank": 5
+},
+{
+"key": "401893021:blk:8474600",
+"date": "2026-12-29",
+"start": "2026-12-30T00:00:00+00:00",
+"game": "NSH @ TBL",
+"team": "NSH",
+"opp": "TBL",
+"player_id": 8474600,
+"name": "Roman Josi",
+"market": "blk",
+"first": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 1.5,
+"dec": 2.4,
+"price": "+140",
+"ev": 0.16572442149665023,
+"mu": 1.5116553833771844,
+"p_under": 0.4857185089569376,
+"q_under": 0.3846153846153846,
+"bet_at": "+116",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+454"
+},
+{
+"line": 2.5,
+"bet_at": "-241"
+}
+],
+"updated": "2026-12-29T22:35Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-29T15:12-06:00",
+"line": 1.5,
+"dec": 2.4,
+"price": "+140",
+"ev": 0.16572442149665023,
+"mu": 1.5116553833771844,
+"p_under": 0.4857185089569376,
+"q_under": 0.3846153846153846,
+"bet_at": "+116",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+454"
+},
+{
+"line": 2.5,
+"bet_at": "-241"
+}
+],
+"updated": "2026-12-29T22:35Z"
+},
+"ok": true,
+"unclear": false,
+"status": "play",
+"rank": 1
+},
 {
 "key": "401893011:sav:8478024",
 "date": "2026-12-27",
