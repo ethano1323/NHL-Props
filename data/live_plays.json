@@ -598,7 +598,7 @@
 ],
 "updated": "2026-12-29T22:35Z"
 },
-"result": null,
+"result": "L",
 "counted": true,
 "last": {
 "ts": "2026-12-29T15:12-06:00",
@@ -625,7 +625,9 @@
 "ok": true,
 "unclear": false,
 "status": "play",
-"rank": 1
+"rank": 1,
+"actual": 2.0,
+"profit": -1.0
 },
 "401893024:blk:8474013": {
 "key": "401893024:blk:8474013",
@@ -659,7 +661,7 @@
 ],
 "updated": "2026-12-29T21:56Z"
 },
-"result": null,
+"result": "L",
 "counted": true,
 "last": {
 "ts": "2026-12-29T15:12-06:00",
@@ -686,7 +688,9 @@
 "ok": true,
 "unclear": false,
 "status": "play",
-"rank": 3
+"rank": 3,
+"actual": 2.0,
+"profit": -1.0
 },
 "401893025:blk:8478136": {
 "key": "401893025:blk:8478136",
@@ -720,7 +724,7 @@
 ],
 "updated": "2026-12-29T22:32Z"
 },
-"result": null,
+"result": "W",
 "counted": true,
 "last": {
 "ts": "2026-12-29T15:12-06:00",
@@ -747,7 +751,9 @@
 "ok": true,
 "unclear": false,
 "status": "play",
-"rank": 5
+"rank": 5,
+"actual": 0.0,
+"profit": 0.8333333333333335
 },
 "401893028:blk:8476457": {
 "key": "401893028:blk:8476457",
@@ -781,7 +787,7 @@
 ],
 "updated": "2026-12-29T22:06Z"
 },
-"result": null,
+"result": "L",
 "counted": true,
 "last": {
 "ts": "2026-12-29T20:16-06:00",
@@ -808,7 +814,9 @@
 "ok": true,
 "unclear": false,
 "status": "play",
-"rank": 3
+"rank": 3,
+"actual": 2.0,
+"profit": -1.0
 },
 "401893029:sav:8480843": {
 "key": "401893029:sav:8480843",
@@ -842,7 +850,7 @@
 ],
 "updated": "2026-12-29T22:26Z"
 },
-"result": null,
+"result": "L",
 "counted": false,
 "last": {
 "ts": "2026-12-29T20:16-06:00",
@@ -869,6 +877,8 @@
 "ok": false,
 "unclear": false,
 "status": "faded",
-"rank": 2
+"rank": 2,
+"actual": 24.0,
+"profit": -1.0
 }
 }
