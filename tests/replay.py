@@ -2,7 +2,8 @@
 import sys, os, json, shutil, tempfile, pathlib, datetime as dt; sys.path.insert(0, "scripts")
 import numpy as np, pandas as pd
 import common; real = common.DATA
-def run(day, hour_utc, tmp, tweak=None):
+def run(day, hour_utc, tmp, tweak=None, inj=()):
+    """inj: [(team nickname, player, status, report date)] shown on the fake ESPN injury report"""
     os.environ["PROPS_NOW"] = f"{day}T{hour_utc}:00+00:00" if hour_utc >= "12:00" else f"{(dt.date.fromisoformat(day)+dt.timedelta(1))}T{hour_utc}:00+00:00"
     import importlib; importlib.reload(common); common.DATA = tmp
     import fetch_props as F, live as L
@@ -13,6 +14,7 @@ def run(day, hour_utc, tmp, tweak=None):
     ids = {"sog": 42, "blk": 44, "sav": 45, "ast": 2, "pts": 1}; full = {v: k for k, v in {**common.NICK}.items()}
     def item(a, m, d, ln, u): return {"athlete": {"$ref": f"x/athletes/{a}?"}, "type": {"id": ids[m]}, "odds": {"american": {"value": common.dec_to_american(d)}}, "lastUpdated": u, "current": {"target": {"value": ln}}}
     def J(u):
+        if u.endswith("/injuries"): return {"injuries": [{"displayName": "Nobody Bruins", "injuries": [{"athlete": {"displayName": "Test Nobody"}, "status": "Out"}]}] + [{"displayName": t, "injuries": [{"athlete": {"displayName": n}, "status": z, "date": d}]} for t, n, z, d in inj]}
         if "/events?" in u: return {"items": [{"$ref": f"x/events/{e}?"} for e in P.event_id.unique()]}
         e = u.split("/events/")[1].split("/")[0]; z = P[P.event_id == e]
         if "propBets" in u: return {"items": [i for r in z[z.market.isin(ids) & z.dec_under.notna() & (z.n_lines == 1)].itertuples() for i in (item(r.athlete_id, r.market, r.dec_over, r.line, r.updated), item(r.athlete_id, r.market, r.dec_under, r.line, r.updated))]}
