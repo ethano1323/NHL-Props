@@ -1,16 +1,14 @@
-# NHL Props, v1.0: live site (saves and blocked-shot unders)
+# NHL Props, v1.2: live site (saves and blocked-shot unders)
 
 Two bets only, the two markets that passed the backtest and the audit: **goalie saves under** and **blocked shots under**. Paper mode until each one proves itself live.
 
-## Upgrading from v0.1 (about 10 minutes)
+## New in v1.2
 
-1. **Upload.** Unzip, then **Add file → Upload files** → drag in `index.html`, `README.md` and the `scripts`, `tests` and `data` folders → **Commit**. They replace the old ones; your prices are kept.
-2. **Add the live workflow.** **Add file → Create new file** → name it `.github/workflows/live.yml` → paste the contents of `live.yml` → **Commit**.
-3. **Replace the backtest workflow.** Open `.github/workflows/backtest.yml` → ✏️ → select all → paste the new `backtest.yml` → **Commit**.
-4. **Turn on the site.** **Settings → Pages** → *Deploy from a branch* → `main` / `(root)` → Save. The address is `https://<your-username>.github.io/NHL-Props/`.
-5. **Discord.** New channel `nhl-props` → ⚙ → **Integrations → Webhooks → New Webhook → Copy URL**. In the repo: **Settings → Secrets and variables → Actions → New repository secret** → `DISCORD_WEBHOOK_URL` → paste.
-6. **First run.** **Actions → Props live → Run workflow** (about 2 minutes). After that it runs by itself.
-7. **Optional.** Site → **Settings**: unit size, sync and ↻ Refresh. Your NHL-Edge token works if you add this repo to it.
+- **Sent = logged.** Every play sent to Discord goes straight into the tracker at the alert price and stays, even if the edge fades or you skip it.
+- **One exception: a questionable top defenseman** (20+ minutes a night) on the player's team. The play is sent as ⏳ and isn't logged until he's ruled in or out.
+- **Checks run all evening.** GitHub was skipping most of the 30-minute schedule (about 3 runs a day). One run now keeps checking until the last puck drop.
+
+**Upgrading (5 minutes):** upload `index.html`, `README.md`, and the `scripts` and `tests` folders. Then open `.github/workflows/live.yml` → ✏️ → select all → paste the new `live.yml` → Commit. Do the same with `backtest.yml`. Your tracked plays are kept and converted on the next run. Don't upload anything into `data`.
 
 ## Your night
 
@@ -18,7 +16,7 @@ Two bets only, the two markets that passed the backtest and the audit: **goalie 
 2. **Saves:** confirm the goalie is starting.
 3. Find **the bet-at price or better** at any of your books. If the book has a different line, use that line's own price on the card.
    - Taking only some? Go down the list from #1. At DraftKings, plays ranked #1–8 returned +12.6% (491 bets) in the backtest and #9 or lower returned −3.6% (116).
-4. **Save bet** with your line and price, or **Skip…**. Grading is automatic the next morning.
+4. Nothing to log. The tracker records every play by itself. **Save bet** is optional, if you also want your own bets here.
 
 ## Rules (frozen Dec 21, 2026)
 
@@ -26,10 +24,11 @@ Two bets only, the two markets that passed the backtest and the audit: **goalie 
 |---|---|
 | Bet | Under, EV ≥ 5% at DraftKings' price (from ESPN), 1u |
 | Limit | None. Every qualifying play shows and counts, ranked by edge. ★ = nightly top 8, tracked separately |
-| Faded | The edge disappeared before puck drop. Not counted |
-| Graded at | The last DraftKings price seen before puck drop |
+| Tracker | Every play sent, graded at the price in the alert |
+| Edge gone | The price moved after the alert. Don't bet it now, but the tracker keeps it |
+| ⏳ Waiting | A defenseman averaging 20+ minutes on his team is questionable (ESPN *Day-To-Day*). Affects saves plays and other defensemen's blocks. **In:** logged if the edge is still 5%+. **Out:** the projection goes up (blocks 7%, saves 3%; less after his first missed game), then it's logged or removed. **No ruling by puck drop:** the box score decides the next morning |
 | Void | Goalie doesn't start, or skater doesn't play |
-| PAPER → LIVE | Tracker profitable over 100 saves plays / 50 blocked-shot plays, **and** DraftKings backtest + tracker z ≥ 2.0. Each market on its own |
+| PAPER → LIVE | Tracker profitable over 100 saves plays / 50 blocked-shot plays, **and** z ≥ 2.0 for the DraftKings backtest plus the live plays still at 5%+ at puck drop (the way the backtest bet). Each market on its own |
 
 ## Backtest record
 
@@ -52,14 +51,16 @@ Anchor     = DraftKings' no-vig line, moved 63% (saves) / 49% (blocks) of the wa
 EV         = chance of the under x price - 1
 ```
 
-`live.yml` runs every 30 minutes from about 8 AM to 10:40 PM CT. `backtest.yml` runs on the 1st of each month: it adds new prices, refits the anchor and refreshes `reports/props_report.md`. The rules don't change.
+`live.yml` checks every 30 minutes (every 15 when a game is within 90 minutes) from the first run GitHub starts that day until the last puck drop. `backtest.yml` runs on the 1st of each month: it adds new prices, refits the anchor and refreshes `reports/props_report.md`. The rules don't change.
 
 ## Troubleshooting
 
 | Problem | Fix |
 |---|---|
-| Site says *data/site.json not found* | Do step 6, and check Pages is on. |
-| **data/live_model.json is missing** | Upload the `data` folder from the zip, or run *Props backtest* once. |
+| Site says *data/site.json not found* | Run *Props live* once, and check Pages is on. |
+| **data/live_model.json is missing** | Run *Props backtest* once. |
+| *Updated* time is still from yesterday by early afternoon | GitHub skipped the morning starts. Tap ↻ Refresh, or run *Props live* once; it then keeps going all evening. |
+| A *Props live* run shows as cancelled | Normal. ↻ Refresh replaces the run in progress. |
 | **STOPPED: ESPN didn't answer** | The next run tries again. |
 | ⚠ *Box scores stop at …* | The free box-score source is behind. Bet lightly until it clears. |
 | Fails at **Save** (403) | **Settings → Actions → General → Workflow permissions → Read and write.** |

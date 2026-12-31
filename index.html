@@ -133,24 +133,27 @@ function banner() {
   return (D.warnings || []).map(w => `<div class="banner"><b class="paper">⚠ ${esc(w)}</b></div>`).join("") + `<div class="banner"><div class="bars">${one("sav")}${one("blk")}</div></div>`;
 }
 function playCard(p) {
-  const key = p.key, saved = S.bets[key], skipped = S.skips[key], l = p.last, f = p.first, faded = p.status === "faded", live = D.status[p.market].live;
-  const moved = f.price !== l.price || f.line !== l.line ? ` <span class="mute">(first U${f.line} ${esc(f.price)})</span>` : "";
-  return `<div class="card ${faded ? "faded" : ""}">
-    <div class="row"><div class="big">${faded ? "" : `<span class="${p.rank <= D.top ? "pos" : "mute"}">#${p.rank}${p.rank <= D.top ? " ★" : ""}</span> `}${what(p, l.line)} ${esc(l.price)}${moved}</div><div><span class="tag ${live ? "live" : "paper"}">${live ? "LIVE" : "PAPER"}</span> <span class="mute">1u</span></div></div>
+  const key = p.key, saved = S.bets[key], skipped = S.skips[key], l = p.last, f = p.first, live = D.status[p.market].live, wait = p.status === "pending", gone = !p.ok;
+  const moved = f.price !== l.price || f.line !== l.line ? ` <span class="mute">(first U${f.line} ${esc(f.price)})</span>` : "", names = (p.wait || []).map(w => esc(w.name)).join(", ");
+  return `<div class="card ${gone ? "faded" : ""}">
+    <div class="row"><div class="big"><span class="${p.rank <= D.top ? "pos" : "mute"}">#${p.rank}${p.rank <= D.top ? " ★" : ""}</span> ${what(p, l.line)} ${esc(l.price)}${moved}</div><div><span class="tag ${live ? "live" : "paper"}">${live ? "LIVE" : "PAPER"}</span> <span class="mute">1u</span></div></div>
     <div class="mute">${esc(p.game)} · ${ct(p.start)} CT · DraftKings</div>
-    ${faded ? `<div style="margin-top:6px"><b>Edge is gone.</b> Don't bet it.</div>` : `<div style="margin-top:6px">EV <b>${spct(l.ev)}</b> · projection <b>${l.mu.toFixed(1)}</b> · under hits ${pct(l.p_under)} vs. ${pct(l.q_under)} in the line</div>
-    <div style="margin-top:6px"><b>Bet U${l.line} at ${esc(l.bet_at)} or better</b></div>
-    <div>${l.alts.map(a => `<span class="chip">Different line? U${a.line} at ${esc(a.bet_at)} or better</span>`).join("")}${p.market === "sav" ? `<span class="chip">${p.unclear ? "⚠ Two goalies listed: confirm he starts" : "Confirm he starts"}</span>` : ""}</div>`}
-    ${!faded || saved ? `<div class="btns">${saved ? `<span class="chip">✅ Saved U${saved.line} at ${am(saved.price)}${saved.book ? " · " + esc(saved.book) : ""}</span><button class="btn" onclick="unsave('${key}')">Undo</button>`
+    ${gone ? `<div style="margin-top:6px"><b>Edge is gone at this price.</b> Don't bet it now.</div>` : `<div style="margin-top:6px">EV <b>${spct(l.ev)}</b> · projection <b>${l.mu.toFixed(1)}</b> · under hits ${pct(l.p_under)} vs. ${pct(l.q_under)} in the line</div>
+    <div style="margin-top:6px"><b>Bet U${l.line} at ${esc(l.bet_at)} or better</b></div>`}
+    ${wait ? `<div style="margin-top:6px">⏳ <b>${names} is questionable.</b> If he plays, it's a bet. If he sits, ${l.ev_out >= D.rules[p.market].ev ? "it's still a bet" : "skip it"} (EV ${spct(l.ev_out)}).</div>` : ""}
+    <div>${p.bet ? `<span class="chip">📝 In the tracker: U${p.bet.line} at ${esc(p.bet.price)}</span>` : ""}${p.why ? `<span class="chip">✅ ${esc(p.why)}</span>` : ""}${gone ? "" : l.alts.map(a => `<span class="chip">Different line? U${a.line} at ${esc(a.bet_at)} or better</span>`).join("")}${p.market === "sav" ? `<span class="chip">${p.unclear ? "⚠ Two goalies listed: confirm he starts" : "Confirm he starts"}</span>` : ""}${p.self_q ? `<span class="chip">⚠ He's listed day-to-day</span>` : ""}</div>
+    <div class="btns">${saved ? `<span class="chip">✅ Saved U${saved.line} at ${am(saved.price)}${saved.book ? " · " + esc(saved.book) : ""}</span><button class="btn" onclick="unsave('${key}')">Undo</button>`
       : skipped ? `<span class="chip">Skipped: ${esc(skipped.reason)}</span><button class="btn" onclick="unskip('${key}')">Undo</button>`
-      : `<button class="btn pri" onclick="saveBet('${key}')">Save bet</button><button class="btn" onclick="skipBet('${key}')">Skip…</button>`}</div>` : ""}</div>`;
+      : `<button class="btn pri" onclick="saveBet('${key}')">Save bet</button><button class="btn" onclick="skipBet('${key}')">Skip…</button>`}</div></div>`;
 }
 function renderPlays() {
-  const t = D.plays.filter(p => p.date === D.today), up = t.filter(p => !started(p)), by = s => up.filter(p => p.status === s).sort((a, b) => b.last.ev - a.last.ev);
-  const on = t.filter(p => started(p) && p.status === "play"), pl = by("play"), fd = by("faded");
-  $("#t-plays").innerHTML = banner() + (pl.length ? `<p class="mute">${pl.length} play${pl.length === 1 ? "" : "s"}, biggest edge first. ★ = tonight's top ${D.top}.</p>` + pl.map(playCard).join("") : `<div class="empty">No plays right now. Prices are checked every 30 minutes from about 8 AM to 10:40 PM CT.</div>`)
-    + (on.length ? `<h2>Game started</h2>` + on.map(p => `<div class="card"><b>${what(p, p.last.line)} ${esc(p.last.price)}</b> <span class="mute">${esc(p.game)}${S.bets[p.key] ? " · ✅ saved" : ""}</span></div>`).join("") : "")
-    + (fd.length ? `<h2>Faded (don't bet)</h2>` + fd.map(playCard).join("") : "");
+  const t = D.plays.filter(p => p.date === D.today), up = t.filter(p => !started(p)).sort((a, b) => b.last.ev - a.last.ev);
+  const pl = up.filter(p => p.status === "play" && p.ok), wt = up.filter(p => p.status === "pending"), gn = up.filter(p => p.status === "play" && !p.ok), dr = t.filter(p => p.status === "dropped"), on = t.filter(p => started(p) && p.status !== "dropped");
+  $("#t-plays").innerHTML = banner() + (pl.length ? `<p class="mute">${pl.length} play${pl.length === 1 ? "" : "s"}, biggest edge first. ★ = tonight's top ${D.top}. All are logged to the tracker automatically.</p>` + pl.map(playCard).join("") : `<div class="empty">No plays right now. Prices are checked every 15–30 minutes until the last puck drop.</div>`)
+    + (wt.length ? `<h2>⏳ Waiting on a teammate</h2><p class="mute">Not logged until he's ruled in or out.</p>` + wt.map(playCard).join("") : "")
+    + (gn.length ? `<h2>Edge gone (don't bet now)</h2><p class="mute">Sent earlier, so the tracker still counts them at the alert price.</p>` + gn.map(playCard).join("") : "")
+    + (dr.length ? `<h2>Removed after teammate news</h2>` + dr.map(p => `<div class="card faded"><b>${what(p, p.last.line)}</b> <span class="mute">${esc(p.game)} · ${esc(p.why || "")}</span></div>`).join("") : "")
+    + (on.length ? `<h2>Game started</h2>` + on.map(p => { const x = p.bet || p.last; return `<div class="card"><b>${what(p, x.line)} ${esc(x.price)}</b> <span class="mute">${esc(p.game)}${p.status === "pending" ? " · ⏳ settled by tomorrow's box score" : ""}${S.bets[p.key] ? " · ✅ saved" : ""}</span></div>`; }).join("") : "");
 }
 
 // ---------- All props ----------
@@ -174,15 +177,16 @@ function renderTracker() {
     return `<tr><td>${n}</td><td>${k}-${q.length - k}</td><td>${q.length ? units(v) : "—"}</td><td>${q.length ? spct(v / q.length) : "—"}</td><td class="mute">${bt}</td></tr>`; }).join("")}</table></div>
   <h2>Where each market stands</h2><div class="scroll"><table><tr><th></th><th>Goalie saves</th><th>Blocked shots</th></tr>
   ${[["Backtest, all", "all"], ["Backtest, ESPN BET", "espnbet"], ["Backtest without fall 2024", "ex_fall24"], ["Backtest, DraftKings", "dk"]].map(([n, k]) => `<tr><td>${n}</td><td>${rec(a.base[k])}</td><td>${rec(b.base[k])}</td></tr>`).join("")}
-  <tr><td><b>Live tracker</b></td><td><b>${rec(a.tracker)}</b></td><td><b>${rec(b.tracker)}</b></td></tr>
-  <tr><td><b>DraftKings backtest + tracker</b></td><td>${rec(a.pooled)} · z ${a.pooled.z.toFixed(2)}</td><td>${rec(b.pooled)} · z ${b.pooled.z.toFixed(2)}</td></tr></table></div>
-  <p class="mute">A market turns LIVE when its tracker is profitable over ${a.track_min} plays (saves) or ${b.track_min} (blocked shots) <b>and</b> the last row reaches z ≥ ${a.z_min.toFixed(1)}. Fall 2024 is split out because ESPN BET's saves lines ran too high then.</p>`;
+  <tr><td><b>Live tracker: every play sent, at the alert price</b></td><td><b>${rec(a.tracker)}</b></td><td><b>${rec(b.tracker)}</b></td></tr>
+  <tr><td>Same plays, only if still 5%+ at puck drop, at that price</td><td>${rec(a.close)}</td><td>${rec(b.close)}</td></tr>
+  <tr><td><b>DraftKings backtest + the row above</b></td><td>${rec(a.pooled)} · z ${a.pooled.z.toFixed(2)}</td><td>${rec(b.pooled)} · z ${b.pooled.z.toFixed(2)}</td></tr></table></div>
+  <p class="mute">A market turns LIVE when its tracker is profitable over ${a.track_min} plays (saves) or ${b.track_min} (blocked shots) <b>and</b> the last row reaches z ≥ ${a.z_min.toFixed(1)}. The backtest bet at the last price before puck drop, so only the puck-drop row is added to it. Fall 2024 is split out because ESPN BET's saves lines ran too high then.</p>`;
   const m = Object.entries(D.monthly || {});
   if (m.length) h += `<h2>By month</h2><table><tr><th>Month</th><th>Record</th><th>Units</th><th>ROI</th></tr>` + m.map(([k, s]) => `<tr><td>${k}</td><td>${s.w}-${s.l}</td><td class="${s.units >= 0 ? "pos" : "neg"}">${units(s.units)}</td><td>${spct(s.roi)}</td></tr>`).join("") + `</table>`;
-  h += `<h2>Graded plays</h2>` + (done.length ? `<div class="scroll"><table><tr><th>Date</th><th>Play</th><th>Price</th><th>Actual</th><th>Result</th></tr>` + done.map(p => `<tr><td>${ctDate(p.start)}</td><td>${what(p, p.last.line)}<br><span class="mute">${esc(p.game)}</span></td><td>${esc(p.last.price)}</td>
+  h += `<h2>Graded plays</h2>` + (done.length ? `<div class="scroll"><table><tr><th>Date</th><th>Play</th><th>Alert price</th><th>Actual</th><th>Result</th></tr>` + done.map(p => `<tr><td>${ctDate(p.start)}</td><td>${what(p, p.bet.line)}<br><span class="mute">${esc(p.game)}${p.why ? " · " + esc(p.why) : ""}</span></td><td>${esc(p.bet.price)}${p.last.price !== p.bet.price || p.last.line !== p.bet.line ? `<br><span class="mute">puck drop U${p.last.line} ${esc(p.last.price)}</span>` : ""}</td>
     <td>${p.actual ?? esc(p.note || "—")}</td><td class="${p.result}">${p.result === "V" ? "Void" : p.result + " " + units(p.profit)}</td></tr>`).join("") + `</table></div>` : `<div class="empty">Nothing graded yet. Results appear the next morning.</div>`);
-  const z = D.plays.filter(p => p.counted === false && ["W", "L"].includes(p.result));
-  if (z.length) h += `<p class="mute">Faded, not counted: ${z.length} plays, ${units(z.reduce((x, p) => x + p.profit, 0))}.</p>`;
+  const z = D.plays.filter(p => p.status === "dropped" && ["W", "L"].includes(p.close_result));
+  if (z.length) h += `<p class="mute">Removed after teammate news, not counted: ${z.length} plays, would have been ${units(z.reduce((x, p) => x + p.close_profit, 0))}.</p>`;
   $("#t-tracker").innerHTML = h;
 }
 
@@ -303,9 +307,10 @@ function renderHow() {
   $("#t-how").innerHTML = `<div class="card"><p>Two bets only: goalie saves <b>under</b> and blocked shots <b>under</b>. They were the only markets that passed the backtest and the follow-up audit.</p>
   <ul><li><b>Projection:</b> ice time, per-minute rate, opponent, rink, home ice, back-to-backs and league-wide trends, from box scores before today.</li>
   <li><b>Anchor:</b> the DraftKings line, moved part of the way toward the projection (${"63% for saves, 49% for blocks at launch"}). Refitted on the 1st of each month.</li>
+  <li><b>Tracker:</b> every play sent to Discord is logged at that price and stays, even if the edge fades or you skip it. The one exception is a play whose team has a questionable defenseman averaging 20+ minutes. It waits until he is ruled in or out. If he sits, his partners block about 7% more shots and his goalie makes about 3% more saves, so the edge is re-checked and the play is logged or removed. If nobody rules on him before puck drop, the box score decides the next morning. Star forwards sitting made no difference.</li>
   <li><b>Play:</b> EV ≥ 5% at DraftKings' price, 1u each. All of them show and count, ranked by edge; ★ marks the nightly top ${D ? D.top : 8}.</li>
   <li><b>Bet at X or better:</b> the worst price that still clears 5%. Other lines have their own number, so check all your books.</li></ul>
-  <p class="mute">Counted plays are graded at the last DraftKings price seen before puck drop. If a goalie doesn't start or a skater doesn't play, the play is void. For entertainment and research, not financial advice.</p></div>`;
+  <p class="mute">If a goalie doesn't start or a skater doesn't play, the play is void. For entertainment and research, not financial advice.</p></div>`;
 }
 
 refreshView();
