@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T14:46-06:00",
+"updated": "2026-12-30T19:43-06:00",
 "today": "2026-12-30",
 "box_latest": "2026-12-29",
 "warnings": [],
@@ -275,38 +275,7 @@
 }
 ],
 "key": "401893031:sav:8480045",
-"started": false,
-"unclear": false
-},
-{
-"game_id": 401893032,
-"player_id": 8482221.0,
-"name": "Devon Levi",
-"market": "sav",
-"line": 23.5,
-"dec_under": 1.8,
-"updated": "2026-12-30T20:06Z",
-"start": "2026-12-31T00:30:00+00:00",
-"team": "EDM",
-"opp": "BOS",
-"game": "EDM @ BOS",
-"mu": 22.950026716310322,
-"q_under": 0.5203045685279188,
-"p_under": 0.5500096944641614,
-"ev": -0.009982549964509535,
-"bet_at": "-110",
-"alts": [
-{
-"line": 22.5,
-"bet_at": "+118"
-},
-{
-"line": 24.5,
-"bet_at": "-141"
-}
-],
-"key": "401893032:sav:8482221",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -337,7 +306,7 @@
 }
 ],
 "key": "401893030:sav:8478009",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -373,6 +342,37 @@
 },
 {
 "game_id": 401893032,
+"player_id": 8482221.0,
+"name": "Devon Levi",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.9523809523809523,
+"updated": "2026-12-31T02:50Z",
+"start": "2026-12-31T00:30:00+00:00",
+"team": "EDM",
+"opp": "BOS",
+"game": "EDM @ BOS",
+"mu": 22.950026716310322,
+"q_under": 0.4753937007874015,
+"p_under": 0.49109577383768954,
+"ev": -0.04119396536451092,
+"bet_at": "+114",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+149"
+},
+{
+"line": 23.5,
+"bet_at": "-114"
+}
+],
+"key": "401893032:sav:8482221",
+"started": true,
+"unclear": false
+},
+{
+"game_id": 401893032,
 "player_id": 8476473.0,
 "name": "Connor Murphy",
 "market": "blk",
@@ -399,7 +399,7 @@
 }
 ],
 "key": "401893032:blk:8476473",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -430,7 +430,7 @@
 }
 ],
 "key": "401893030:sav:8480313",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -439,29 +439,29 @@
 "name": "Michael DiPietro",
 "market": "sav",
 "line": 23.5,
-"dec_under": 1.8,
+"dec_under": 1.8333333333333335,
 "updated": "2026-12-30T14:10Z",
 "start": "2026-12-31T00:30:00+00:00",
 "team": "BOS",
 "opp": "EDM",
 "game": "EDM @ BOS",
 "mu": 23.91664361196343,
-"q_under": 0.5147058823529412,
-"p_under": 0.5079813578398744,
-"ev": -0.08563355588822608,
-"bet_at": "+107",
+"q_under": 0.5048923679060665,
+"p_under": 0.5043130745367749,
+"ev": -0.07542603001591264,
+"bet_at": "+108",
 "alts": [
 {
 "line": 22.5,
-"bet_at": "+138"
+"bet_at": "+140"
 },
 {
 "line": 24.5,
-"bet_at": "-120"
+"bet_at": "-118"
 }
 ],
 "key": "401893032:sav:8480022",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -492,7 +492,7 @@
 }
 ],
 "key": "401893031:sav:8474593",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
