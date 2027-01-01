@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T13:35-06:00",
+"updated": "2027-01-01T13:50-06:00",
 "today": "2027-01-01",
 "box_latest": "2026-12-31",
 "games_left": [
@@ -301,6 +301,37 @@
 "unclear": false
 },
 {
+"game_id": 401893043,
+"player_id": 8480280.0,
+"name": "Jeremy Swayman",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.8695652173913042,
+"updated": "2027-01-01T21:53Z",
+"start": "2027-01-01T20:00:00+00:00",
+"team": "BOS",
+"opp": "CHI",
+"game": "BOS @ CHI",
+"mu": 22.325021018055203,
+"q_under": 0.5,
+"p_under": 0.5272388063677023,
+"ev": -0.014292666356034989,
+"bet_at": "-101",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+130"
+},
+{
+"line": 23.5,
+"bet_at": "-130"
+}
+],
+"key": "401893043:sav:8480280",
+"started": false,
+"unclear": false
+},
+{
 "game_id": 401893042,
 "player_id": 8481020.0,
 "name": "Justus Annunen",
@@ -329,37 +360,6 @@
 ],
 "key": "401893042:sav:8481020",
 "started": true,
-"unclear": false
-},
-{
-"game_id": 401893043,
-"player_id": 8480280.0,
-"name": "Jeremy Swayman",
-"market": "sav",
-"line": 22.5,
-"dec_under": 1.8,
-"updated": "2027-01-01T21:53Z",
-"start": "2027-01-01T20:00:00+00:00",
-"team": "BOS",
-"opp": "CHI",
-"game": "BOS @ CHI",
-"mu": 22.325021018055203,
-"q_under": 0.5147058823529412,
-"p_under": 0.532716189321392,
-"ev": -0.04111085922149438,
-"bet_at": "-103",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+127"
-},
-{
-"line": 23.5,
-"bet_at": "-133"
-}
-],
-"key": "401893043:sav:8480280",
-"started": false,
 "unclear": false
 },
 {
