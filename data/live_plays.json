@@ -1279,7 +1279,7 @@
 },
 "result": null,
 "wait": [],
-"locked": false,
+"locked": true,
 "close_ok": false,
 "status": "play",
 "counted": true,
