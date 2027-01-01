@@ -1277,7 +1277,7 @@
 ],
 "updated": "2026-12-31T19:26Z"
 },
-"result": null,
+"result": "W",
 "wait": [],
 "locked": true,
 "close_ok": false,
@@ -1330,6 +1330,10 @@
 "ok": false,
 "unclear": false,
 "self_q": false,
-"rank": 1
+"rank": 1,
+"actual": 23.0,
+"profit": 0.8333333333333335,
+"close_result": "W",
+"close_profit": 0.7692307692307692
 }
 }
