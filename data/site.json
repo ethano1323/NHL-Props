@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:55-06:00",
+"updated": "2026-12-31T18:10-06:00",
 "today": "2026-12-31",
 "box_latest": "2026-12-30",
 "games_left": [
@@ -282,37 +282,6 @@
 "unclear": false
 },
 {
-"game_id": 401893041,
-"player_id": 8481581.0,
-"name": "Thomas Harley",
-"market": "blk",
-"line": 1.5,
-"dec_under": 2.0,
-"updated": "2027-01-01T00:16Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "DAL",
-"opp": "NYR",
-"game": "NYR @ DAL",
-"mu": 1.6462752151348021,
-"q_under": 0.46153846153846156,
-"p_under": 0.5058924817895518,
-"ev": 0.011784963579103636,
-"bet_at": "+108",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+415"
-},
-{
-"line": 2.5,
-"bet_at": "-252"
-}
-],
-"key": "401893041:blk:8481581",
-"started": false,
-"unclear": false
-},
-{
 "game_id": 401893036,
 "player_id": 8481611.0,
 "name": "Pyotr Kochetkov",
@@ -341,6 +310,37 @@
 ],
 "key": "401893036:sav:8481611",
 "started": true,
+"unclear": false
+},
+{
+"game_id": 401893041,
+"player_id": 8481581.0,
+"name": "Thomas Harley",
+"market": "blk",
+"line": 1.5,
+"dec_under": 2.0,
+"updated": "2027-01-01T00:16Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "DAL",
+"opp": "NYR",
+"game": "NYR @ DAL",
+"mu": 1.6462752151348021,
+"q_under": 0.4579439252336449,
+"p_under": 0.504050918989589,
+"ev": 0.008101837979177962,
+"bet_at": "+108",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+418"
+},
+{
+"line": 2.5,
+"bet_at": "-250"
+}
+],
+"key": "401893041:blk:8481581",
+"started": false,
 "unclear": false
 },
 {
@@ -995,7 +995,7 @@
 "updated": "2026-12-31T19:26Z"
 },
 "last": {
-"ts": "2026-12-31T17:55-06:00",
+"ts": "2026-12-31T18:10-06:00",
 "line": 26.5,
 "dec": 1.8333333333333335,
 "price": "-120",
