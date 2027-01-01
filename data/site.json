@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:08-06:00",
+"updated": "2027-01-01T17:09-06:00",
 "today": "2027-01-01",
 "box_latest": "2026-12-31",
 "games_left": [],
@@ -669,6 +669,37 @@
 },
 {
 "game_id": 401893046,
+"player_id": 8482661.0,
+"name": "Jesper Wallstedt",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.8,
+"updated": "2027-01-01T23:58Z",
+"start": "2027-01-01T23:00:00+00:00",
+"team": "MIN",
+"opp": "PIT",
+"game": "MIN @ PIT",
+"mu": 22.29443710188788,
+"q_under": 0.5147058823529412,
+"p_under": 0.5303290362271175,
+"ev": -0.045407734791188537,
+"bet_at": "-102",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+129"
+},
+{
+"line": 23.5,
+"bet_at": "-132"
+}
+],
+"key": "401893046:sav:8482661",
+"started": true,
+"unclear": false
+},
+{
+"game_id": 401893046,
 "player_id": 8474716.0,
 "name": "Jared Spurgeon",
 "market": "blk",
@@ -726,37 +757,6 @@
 }
 ],
 "key": "401893046:blk:8479398",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893046,
-"player_id": 8482661.0,
-"name": "Jesper Wallstedt",
-"market": "sav",
-"line": 22.5,
-"dec_under": 1.7692307692307692,
-"updated": "2027-01-01T23:58Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "MIN",
-"opp": "PIT",
-"game": "MIN @ PIT",
-"mu": 22.29443710188788,
-"q_under": 0.5246062992125984,
-"p_under": 0.533741095627787,
-"ev": -0.055688830812376855,
-"bet_at": "-103",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+127"
-},
-{
-"line": 23.5,
-"bet_at": "-133"
-}
-],
-"key": "401893046:sav:8482661",
 "started": true,
 "unclear": false
 },
