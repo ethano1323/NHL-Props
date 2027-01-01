@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T15:36-06:00",
+"updated": "2027-01-01T15:51-06:00",
 "today": "2027-01-01",
 "box_latest": "2026-12-31",
 "games_left": [
@@ -391,37 +391,6 @@
 "unclear": false
 },
 {
-"game_id": 401893046,
-"player_id": 8482661.0,
-"name": "Jesper Wallstedt",
-"market": "sav",
-"line": 23.5,
-"dec_under": 1.7692307692307692,
-"updated": "2027-01-01T23:58Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "MIN",
-"opp": "PIT",
-"game": "MIN @ PIT",
-"mu": 22.29443710188788,
-"q_under": 0.5246062992125984,
-"p_under": 0.5774374790095576,
-"ev": 0.02162015517075555,
-"bet_at": "-122",
-"alts": [
-{
-"line": 22.5,
-"bet_at": "+106"
-},
-{
-"line": 24.5,
-"bet_at": "-159"
-}
-],
-"key": "401893046:sav:8482661",
-"started": false,
-"unclear": false
-},
-{
 "game_id": 401893044,
 "player_id": 8476316.0,
 "name": "Laurent Brossoit",
@@ -546,37 +515,6 @@
 "unclear": false
 },
 {
-"game_id": 401893046,
-"player_id": 8483703.0,
-"name": "Sergei Murashov",
-"market": "sav",
-"line": 25.5,
-"dec_under": 1.9523809523809523,
-"updated": "2027-01-01T20:33Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "PIT",
-"opp": "MIN",
-"game": "MIN @ PIT",
-"mu": 25.542391887672277,
-"q_under": 0.47969543147208116,
-"p_under": 0.5072530914051203,
-"ev": -0.009648726304288924,
-"bet_at": "+107",
-"alts": [
-{
-"line": 24.5,
-"bet_at": "+136"
-},
-{
-"line": 26.5,
-"bet_at": "-117"
-}
-],
-"key": "401893046:sav:8483703",
-"started": false,
-"unclear": false
-},
-{
 "game_id": 401893045,
 "player_id": 8477498.0,
 "name": "Darnell Nurse",
@@ -667,6 +605,37 @@
 ],
 "key": "401893042:sav:8481020",
 "started": true,
+"unclear": false
+},
+{
+"game_id": 401893046,
+"player_id": 8483703.0,
+"name": "Sergei Murashov",
+"market": "sav",
+"line": 25.5,
+"dec_under": 1.9090909090909092,
+"updated": "2027-01-01T20:33Z",
+"start": "2027-01-01T23:00:00+00:00",
+"team": "PIT",
+"opp": "MIN",
+"game": "MIN @ PIT",
+"mu": 25.542391887672277,
+"q_under": 0.4852941176470589,
+"p_under": 0.5091893824456071,
+"ev": -0.027911178967477412,
+"bet_at": "+106",
+"alts": [
+{
+"line": 24.5,
+"bet_at": "+135"
+},
+{
+"line": 26.5,
+"bet_at": "-118"
+}
+],
+"key": "401893046:sav:8483703",
+"started": false,
 "unclear": false
 },
 {
@@ -790,6 +759,37 @@
 }
 ],
 "key": "401893046:blk:8474716",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893046,
+"player_id": 8482661.0,
+"name": "Jesper Wallstedt",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.7692307692307692,
+"updated": "2027-01-01T23:58Z",
+"start": "2027-01-01T23:00:00+00:00",
+"team": "MIN",
+"opp": "PIT",
+"game": "MIN @ PIT",
+"mu": 22.29443710188788,
+"q_under": 0.5246062992125984,
+"p_under": 0.533741095627787,
+"ev": -0.055688830812376855,
+"bet_at": "-103",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+127"
+},
+{
+"line": 23.5,
+"bet_at": "-133"
+}
+],
+"key": "401893046:sav:8482661",
 "started": false,
 "unclear": false
 },
@@ -918,7 +918,7 @@
 "updated": "2027-01-01T23:13Z"
 },
 "last": {
-"ts": "2027-01-01T15:36-06:00",
+"ts": "2027-01-01T15:51-06:00",
 "line": 1.5,
 "dec": 1.9090909090909092,
 "price": "-110",
