@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:40-06:00",
+"updated": "2026-12-31T18:56-06:00",
 "today": "2026-12-31",
 "box_latest": "2026-12-30",
 "games_left": [
@@ -189,37 +189,6 @@
 ],
 "props": [
 {
-"game_id": 401893040,
-"player_id": 8479973.0,
-"name": "Stuart Skinner",
-"market": "sav",
-"line": 26.5,
-"dec_under": 1.8333333333333335,
-"updated": "2026-12-31T19:26Z",
-"start": "2027-01-01T01:00:00+00:00",
-"team": "WPG",
-"opp": "CGY",
-"game": "WPG @ CGY",
-"mu": 25.176304591996285,
-"q_under": 0.5101214574898785,
-"p_under": 0.5727910007532722,
-"ev": 0.05011683471433237,
-"bet_at": "-120",
-"alts": [
-{
-"line": 25.5,
-"bet_at": "+104"
-},
-{
-"line": 27.5,
-"bet_at": "-151"
-}
-],
-"key": "401893040:sav:8479973",
-"started": false,
-"unclear": false
-},
-{
 "game_id": 401893041,
 "player_id": 8479323.0,
 "name": "Adam Fox",
@@ -247,6 +216,37 @@
 }
 ],
 "key": "401893041:blk:8479323",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893040,
+"player_id": 8479973.0,
+"name": "Stuart Skinner",
+"market": "sav",
+"line": 26.5,
+"dec_under": 1.7692307692307692,
+"updated": "2026-12-31T19:26Z",
+"start": "2027-01-01T01:00:00+00:00",
+"team": "WPG",
+"opp": "CGY",
+"game": "WPG @ CGY",
+"mu": 25.176304591996285,
+"q_under": 0.5246062992125984,
+"p_under": 0.5780874920272936,
+"ev": 0.022770178202134783,
+"bet_at": "-122",
+"alts": [
+{
+"line": 25.5,
+"bet_at": "+102"
+},
+{
+"line": 27.5,
+"bet_at": "-154"
+}
+],
+"key": "401893040:sav:8479973",
 "started": false,
 "unclear": false
 },
@@ -969,7 +969,7 @@
 "result": null,
 "wait": [],
 "locked": false,
-"close_ok": true,
+"close_ok": false,
 "status": "play",
 "counted": true,
 "bet": {
@@ -995,28 +995,28 @@
 "updated": "2026-12-31T19:26Z"
 },
 "last": {
-"ts": "2026-12-31T18:40-06:00",
+"ts": "2026-12-31T18:56-06:00",
 "line": 26.5,
-"dec": 1.8333333333333335,
-"price": "-120",
-"ev": 0.05011683471433237,
+"dec": 1.7692307692307692,
+"price": "-130",
+"ev": 0.022770178202134783,
 "mu": 25.176304591996285,
-"p_under": 0.5727910007532722,
-"q_under": 0.5101214574898785,
-"bet_at": "-120",
+"p_under": 0.5780874920272936,
+"q_under": 0.5246062992125984,
+"bet_at": "-122",
 "alts": [
 {
 "line": 25.5,
-"bet_at": "+104"
+"bet_at": "+102"
 },
 {
 "line": 27.5,
-"bet_at": "-151"
+"bet_at": "-154"
 }
 ],
 "updated": "2026-12-31T19:26Z"
 },
-"ok": true,
+"ok": false,
 "unclear": false,
 "self_q": false,
 "rank": 1
