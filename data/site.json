@@ -1,10 +1,8 @@
 {
-"updated": "2027-01-01T16:53-06:00",
+"updated": "2027-01-01T17:08-06:00",
 "today": "2027-01-01",
 "box_latest": "2026-12-31",
-"games_left": [
-"2027-01-01T23:00:00+00:00"
-],
+"games_left": [],
 "warnings": [],
 "unmatched": [],
 "top": 8,
@@ -210,29 +208,29 @@
 "name": "Kaedan Korczak",
 "market": "blk",
 "line": 1.5,
-"dec_under": 1.9090909090909092,
+"dec_under": 1.8695652173913042,
 "updated": "2027-01-01T23:13Z",
 "start": "2027-01-01T23:00:00+00:00",
 "team": "PIT",
 "opp": "MIN",
 "game": "MIN @ PIT",
 "mu": 1.3597947094181244,
-"q_under": 0.4852941176470589,
-"p_under": 0.5624150765269398,
-"ev": 0.07370150973324874,
-"bet_at": "-115",
+"q_under": 0.4951076320939335,
+"p_under": 0.5674032822290225,
+"ev": 0.060797440689041915,
+"bet_at": "-118",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+341"
+"bet_at": "+335"
 },
 {
 "line": 2.5,
-"bet_at": "-326"
+"bet_at": "-331"
 }
 ],
 "key": "401893046:blk:8481527",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -511,7 +509,7 @@
 }
 ],
 "key": "401893046:sav:8483703",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -666,7 +664,7 @@
 }
 ],
 "key": "401893046:blk:8476463",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -697,7 +695,7 @@
 }
 ],
 "key": "401893046:blk:8474716",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -728,7 +726,7 @@
 }
 ],
 "key": "401893046:blk:8479398",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -759,7 +757,7 @@
 }
 ],
 "key": "401893046:sav:8482661",
-"started": false,
+"started": true,
 "unclear": false
 },
 {
@@ -860,7 +858,7 @@
 },
 "result": null,
 "wait": [],
-"locked": false,
+"locked": true,
 "close_ok": true,
 "status": "play",
 "counted": true,

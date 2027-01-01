@@ -1791,7 +1791,7 @@
 },
 "result": null,
 "wait": [],
-"locked": false,
+"locked": true,
 "close_ok": true,
 "status": "play",
 "counted": true,
