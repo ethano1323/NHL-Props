@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:41-06:00",
+"updated": "2026-12-31T19:56-06:00",
 "today": "2026-12-31",
 "box_latest": "2026-12-30",
 "games_left": [
@@ -250,37 +250,6 @@
 "unclear": false
 },
 {
-"game_id": 401893041,
-"player_id": 8476902.0,
-"name": "Esa Lindell",
-"market": "blk",
-"line": 1.5,
-"dec_under": 1.9523809523809523,
-"updated": "2027-01-01T00:16Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "DAL",
-"opp": "NYR",
-"game": "NYR @ DAL",
-"mu": 1.576322895336953,
-"q_under": 0.4753937007874015,
-"p_under": 0.5231878048725032,
-"ev": 0.021461904751077565,
-"bet_at": "+101",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+390"
-},
-{
-"line": 2.5,
-"bet_at": "-271"
-}
-],
-"key": "401893041:blk:8476902",
-"started": false,
-"unclear": false
-},
-{
 "game_id": 401893036,
 "player_id": 8481611.0,
 "name": "Pyotr Kochetkov",
@@ -309,37 +278,6 @@
 ],
 "key": "401893036:sav:8481611",
 "started": true,
-"unclear": false
-},
-{
-"game_id": 401893041,
-"player_id": 8481581.0,
-"name": "Thomas Harley",
-"market": "blk",
-"line": 1.5,
-"dec_under": 2.0,
-"updated": "2027-01-01T00:16Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "DAL",
-"opp": "NYR",
-"game": "NYR @ DAL",
-"mu": 1.6462752151348021,
-"q_under": 0.4579439252336449,
-"p_under": 0.504050918989589,
-"ev": 0.008101837979177962,
-"bet_at": "+108",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+418"
-},
-{
-"line": 2.5,
-"bet_at": "-250"
-}
-],
-"key": "401893041:blk:8481581",
-"started": false,
 "unclear": false
 },
 {
@@ -437,6 +375,37 @@
 },
 {
 "game_id": 401893041,
+"player_id": 8476902.0,
+"name": "Esa Lindell",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.8695652173913042,
+"updated": "2027-01-01T00:16Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "DAL",
+"opp": "NYR",
+"game": "NYR @ DAL",
+"mu": 1.576322895336953,
+"q_under": 0.490521327014218,
+"p_under": 0.5308753818482599,
+"ev": -0.007493851327166401,
+"bet_at": "-102",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+378"
+},
+{
+"line": 2.5,
+"bet_at": "-278"
+}
+],
+"key": "401893041:blk:8476902",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893041,
 "player_id": 8480434.0,
 "name": "Sean Durzi",
 "market": "blk",
@@ -529,6 +498,37 @@
 "unclear": false
 },
 {
+"game_id": 401893041,
+"player_id": 8481581.0,
+"name": "Thomas Harley",
+"market": "blk",
+"line": 1.5,
+"dec_under": 1.9090909090909092,
+"updated": "2027-01-01T00:16Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "DAL",
+"opp": "NYR",
+"game": "NYR @ DAL",
+"mu": 1.6462752151348021,
+"q_under": 0.4809885931558936,
+"p_under": 0.5158226456829169,
+"ev": -0.015247676423522205,
+"bet_at": "+104",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+399"
+},
+{
+"line": 2.5,
+"bet_at": "-261"
+}
+],
+"key": "401893041:blk:8481581",
+"started": false,
+"unclear": false
+},
+{
 "game_id": 401893040,
 "player_id": 8480049.0,
 "name": "Dylan Samberg",
@@ -588,37 +588,6 @@
 ],
 "key": "401893040:blk:8477810",
 "started": true,
-"unclear": false
-},
-{
-"game_id": 401893041,
-"player_id": 8479193.0,
-"name": "Casey DeSmith",
-"market": "sav",
-"line": 20.5,
-"dec_under": 1.8695652173913042,
-"updated": "2026-12-31T21:09Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "DAL",
-"opp": "NYR",
-"game": "NYR @ DAL",
-"mu": 20.38097507528726,
-"q_under": 0.4951076320939335,
-"p_under": 0.5234939705221822,
-"ev": -0.021293881197659514,
-"bet_at": "+101",
-"alts": [
-{
-"line": 19.5,
-"bet_at": "+136"
-},
-{
-"line": 21.5,
-"bet_at": "-131"
-}
-],
-"key": "401893041:sav:8479193",
-"started": false,
 "unclear": false
 },
 {
@@ -743,6 +712,37 @@
 ],
 "key": "401893037:sav:8484170",
 "started": true,
+"unclear": false
+},
+{
+"game_id": 401893041,
+"player_id": 8479193.0,
+"name": "Casey DeSmith",
+"market": "sav",
+"line": 20.5,
+"dec_under": 1.7692307692307692,
+"updated": "2026-12-31T21:09Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "DAL",
+"opp": "NYR",
+"game": "NYR @ DAL",
+"mu": 20.38097507528726,
+"q_under": 0.5246062992125984,
+"p_under": 0.5344876297855532,
+"ev": -0.05436803961017511,
+"bet_at": "-104",
+"alts": [
+{
+"line": 19.5,
+"bet_at": "+130"
+},
+{
+"line": 21.5,
+"bet_at": "-137"
+}
+],
+"key": "401893041:sav:8479193",
+"started": false,
 "unclear": false
 },
 {
@@ -906,25 +906,25 @@
 "name": "Joonas Korpisalo",
 "market": "sav",
 "line": 22.5,
-"dec_under": 1.8333333333333335,
+"dec_under": 1.8695652173913042,
 "updated": "2026-12-31T21:15Z",
 "start": "2027-01-01T02:00:00+00:00",
 "team": "NYR",
 "opp": "DAL",
 "game": "NYR @ DAL",
 "mu": 24.057607396320986,
-"q_under": 0.5048923679060665,
-"p_under": 0.4562968601930192,
-"ev": -0.16345575631279807,
-"bet_at": "+130",
+"q_under": 0.4951076320939335,
+"p_under": 0.45267049026620654,
+"ev": -0.15370299645883134,
+"bet_at": "+132",
 "alts": [
 {
 "line": 21.5,
-"bet_at": "+167"
+"bet_at": "+170"
 },
 {
 "line": 23.5,
-"bet_at": "+100"
+"bet_at": "+102"
 }
 ],
 "key": "401893041:sav:8476914",
