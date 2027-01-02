@@ -1,9 +1,25 @@
 {
-"updated": "2027-01-01T21:24-06:00",
-"today": "2027-01-01",
+"updated": "2027-01-01T23:54-06:00",
+"today": "2027-01-02",
 "box_latest": "2026-12-31",
-"games_left": [],
-"warnings": [],
+"games_left": [
+"2027-01-02T18:00:00+00:00",
+"2027-01-02T20:30:00+00:00",
+"2027-01-03T00:00:00+00:00",
+"2027-01-03T00:00:00+00:00",
+"2027-01-03T00:00:00+00:00",
+"2027-01-03T00:00:00+00:00",
+"2027-01-03T00:00:00+00:00",
+"2027-01-03T00:00:00+00:00",
+"2027-01-03T00:00:00+00:00",
+"2027-01-03T01:00:00+00:00",
+"2027-01-03T02:00:00+00:00",
+"2027-01-03T03:00:00+00:00",
+"2027-01-03T03:00:00+00:00"
+],
+"warnings": [
+"DraftKings hasn't posted saves or blocked-shot props yet."
+],
 "unmatched": [],
 "top": 8,
 "rules": {
@@ -135,725 +151,98 @@
 "model_month": "2027-01",
 "games": [
 {
-"id": "401893042",
-"start": "2027-01-01T19:00:00+00:00",
-"away": "FLA",
-"home": "NSH",
-"props": 2
+"id": "401893048",
+"start": "2027-01-02T18:00:00+00:00",
+"away": "MTL",
+"home": "FLA",
+"props": 0
 },
 {
-"id": "401893043",
-"start": "2027-01-01T20:00:00+00:00",
+"id": "401893047",
+"start": "2027-01-02T20:30:00+00:00",
+"away": "EDM",
+"home": "DET",
+"props": 0
+},
+{
+"id": "401893049",
+"start": "2027-01-03T00:00:00+00:00",
+"away": "BUF",
+"home": "TBL",
+"props": 0
+},
+{
+"id": "401893050",
+"start": "2027-01-03T00:00:00+00:00",
+"away": "OTT",
+"home": "WSH",
+"props": 0
+},
+{
+"id": "401893051",
+"start": "2027-01-03T00:00:00+00:00",
+"away": "NSH",
+"home": "CAR",
+"props": 0
+},
+{
+"id": "401893052",
+"start": "2027-01-03T00:00:00+00:00",
 "away": "BOS",
-"home": "CHI",
-"props": 2
+"home": "CBJ",
+"props": 0
 },
 {
-"id": "401893044",
-"start": "2027-01-01T21:00:00+00:00",
-"away": "NJD",
-"home": "ANA",
-"props": 5
+"id": "401893053",
+"start": "2027-01-03T00:00:00+00:00",
+"away": "STL",
+"home": "MIN",
+"props": 0
 },
 {
-"id": "401893045",
-"start": "2027-01-01T21:00:00+00:00",
-"away": "PHI",
+"id": "401893054",
+"start": "2027-01-03T00:00:00+00:00",
+"away": "CGY",
+"home": "WPG",
+"props": 0
+},
+{
+"id": "401893055",
+"start": "2027-01-03T00:00:00+00:00",
+"away": "TOR",
 "home": "SJS",
-"props": 6
+"props": 0
 },
 {
-"id": "401893046",
-"start": "2027-01-01T23:00:00+00:00",
-"away": "MIN",
-"home": "PIT",
-"props": 7
+"id": "401893056",
+"start": "2027-01-03T01:00:00+00:00",
+"away": "CHI",
+"home": "DAL",
+"props": 0
+},
+{
+"id": "401893057",
+"start": "2027-01-03T02:00:00+00:00",
+"away": "NJD",
+"home": "LAK",
+"props": 0
+},
+{
+"id": "401893059",
+"start": "2027-01-03T03:00:00+00:00",
+"away": "COL",
+"home": "VGK",
+"props": 0
+},
+{
+"id": "401893060",
+"start": "2027-01-03T03:00:00+00:00",
+"away": "NYI",
+"home": "SEA",
+"props": 0
 }
 ],
-"props": [
-{
-"game_id": 401893044,
-"player_id": 8481605.0,
-"name": "Jackson LaCombe",
-"market": "blk",
-"line": 1.5,
-"dec_under": 2.35,
-"updated": "2027-01-01T23:08Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "ANA",
-"opp": "NJD",
-"game": "NJD @ ANA",
-"mu": 1.5483844546023258,
-"q_under": 0.39375424304141204,
-"p_under": 0.4850388011541734,
-"ev": 0.1398411827123076,
-"bet_at": "+116",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+454"
-},
-{
-"line": 2.5,
-"bet_at": "-238"
-}
-],
-"key": "401893044:blk:8481605",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893046,
-"player_id": 8481527.0,
-"name": "Kaedan Korczak",
-"market": "blk",
-"line": 1.5,
-"dec_under": 1.8695652173913042,
-"updated": "2027-01-01T23:13Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "PIT",
-"opp": "MIN",
-"game": "MIN @ PIT",
-"mu": 1.3597963966160715,
-"q_under": 0.4951076320939335,
-"p_under": 0.5674030078656855,
-"ev": 0.06079692774889023,
-"bet_at": "-118",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+335"
-},
-{
-"line": 2.5,
-"bet_at": "-331"
-}
-],
-"key": "401893046:blk:8481527",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893044,
-"player_id": 8482178.0,
-"name": "Ian Moore",
-"market": "blk",
-"line": 1.5,
-"dec_under": 2.0,
-"updated": "2027-01-01T23:08Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "ANA",
-"opp": "NJD",
-"game": "NJD @ ANA",
-"mu": 1.497189722538641,
-"q_under": 0.46153846153846156,
-"p_under": 0.5285570947956291,
-"ev": 0.057114189591258135,
-"bet_at": "-101",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+384"
-},
-{
-"line": 2.5,
-"bet_at": "-280"
-}
-],
-"key": "401893044:blk:8482178",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893045,
-"player_id": 8477948.0,
-"name": "Travis Sanheim",
-"market": "blk",
-"line": 1.5,
-"dec_under": 2.0,
-"updated": "2027-01-01T23:10Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "PHI",
-"opp": "SJS",
-"game": "PHI @ SJS",
-"mu": 1.5010803308543417,
-"q_under": 0.46153846153846156,
-"p_under": 0.5279653277911871,
-"ev": 0.0559306555823742,
-"bet_at": "-101",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+385"
-},
-{
-"line": 2.5,
-"bet_at": "-280"
-}
-],
-"key": "401893045:blk:8477948",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893044,
-"player_id": 8478399.0,
-"name": "Jonas Siegenthaler",
-"market": "blk",
-"line": 1.5,
-"dec_under": 2.25,
-"updated": "2027-01-01T23:07Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "NJD",
-"opp": "ANA",
-"game": "NJD @ ANA",
-"mu": 1.731042121750895,
-"q_under": 0.4112149532710281,
-"p_under": 0.4685096665387236,
-"ev": 0.054146749712128184,
-"bet_at": "+124",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+479"
-},
-{
-"line": 2.5,
-"bet_at": "-217"
-}
-],
-"key": "401893044:blk:8478399",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893045,
-"player_id": 8477499.0,
-"name": "Rasmus Ristolainen",
-"market": "blk",
-"line": 1.5,
-"dec_under": 1.7142857142857144,
-"updated": "2027-01-01T23:10Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "PHI",
-"opp": "SJS",
-"game": "PHI @ SJS",
-"mu": 1.2134660891806073,
-"q_under": 0.5384615384615384,
-"p_under": 0.6136883762281271,
-"ev": 0.05203721639107517,
-"bet_at": "-141",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+284"
-},
-{
-"line": 2.5,
-"bet_at": "-404"
-}
-],
-"key": "401893045:blk:8477499",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893045,
-"player_id": 8476885.0,
-"name": "Jacob Trouba",
-"market": "blk",
-"line": 1.5,
-"dec_under": 1.9090909090909092,
-"updated": "2027-01-01T23:10Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "SJS",
-"opp": "PHI",
-"game": "PHI @ SJS",
-"mu": 1.482190685532473,
-"q_under": 0.4809885931558936,
-"p_under": 0.5408838687666846,
-"ev": 0.032596476736397983,
-"bet_at": "-106",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+366"
-},
-{
-"line": 2.5,
-"bet_at": "-294"
-}
-],
-"key": "401893045:blk:8476885",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893044,
-"player_id": 8476316.0,
-"name": "Laurent Brossoit",
-"market": "sav",
-"line": 24.5,
-"dec_under": 1.9090909090909092,
-"updated": "2027-01-01T17:49Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "ANA",
-"opp": "NJD",
-"game": "NJD @ ANA",
-"mu": 23.960778769847614,
-"q_under": 0.4898785425101214,
-"p_under": 0.5349152404491441,
-"ev": 0.02120182267563875,
-"bet_at": "-104",
-"alts": [
-{
-"line": 23.5,
-"bet_at": "+123"
-},
-{
-"line": 25.5,
-"bet_at": "-132"
-}
-],
-"key": "401893044:sav:8476316",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893046,
-"player_id": 8477845.0,
-"name": "Trevor van Riemsdyk",
-"market": "blk",
-"line": 1.5,
-"dec_under": 1.9523809523809523,
-"updated": "2027-01-02T01:40Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "PIT",
-"opp": "MIN",
-"game": "MIN @ PIT",
-"mu": 1.608735996395145,
-"q_under": 0.4713467048710601,
-"p_under": 0.5171303172704294,
-"ev": 0.009635381337504967,
-"bet_at": "+103",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+398"
-},
-{
-"line": 2.5,
-"bet_at": "-264"
-}
-],
-"key": "401893046:blk:8477845",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893044,
-"player_id": 8476945.0,
-"name": "Connor Hellebuyck",
-"market": "sav",
-"line": 24.5,
-"dec_under": 1.8695652173913042,
-"updated": "2027-01-01T22:03Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "NJD",
-"opp": "ANA",
-"game": "NJD @ ANA",
-"mu": 24.044218758139568,
-"q_under": 0.5,
-"p_under": 0.5349147144863977,
-"ev": 5.7944474569637805e-05,
-"bet_at": "-104",
-"alts": [
-{
-"line": 23.5,
-"bet_at": "+123"
-},
-{
-"line": 25.5,
-"bet_at": "-132"
-}
-],
-"key": "401893044:sav:8476945",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893043,
-"player_id": 8480280.0,
-"name": "Jeremy Swayman",
-"market": "sav",
-"line": 22.5,
-"dec_under": 1.9090909090909092,
-"updated": "2027-01-01T21:53Z",
-"start": "2027-01-01T20:00:00+00:00",
-"team": "BOS",
-"opp": "CHI",
-"game": "BOS @ CHI",
-"mu": 22.325062081285314,
-"q_under": 0.4898785425101214,
-"p_under": 0.5203848599488542,
-"ev": -0.006537994643096456,
-"bet_at": "+102",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+134"
-},
-{
-"line": 23.5,
-"bet_at": "-127"
-}
-],
-"key": "401893043:sav:8480280",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893046,
-"player_id": 8483703.0,
-"name": "Sergei Murashov",
-"market": "sav",
-"line": 25.5,
-"dec_under": 1.9523809523809523,
-"updated": "2027-01-01T20:33Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "PIT",
-"opp": "MIN",
-"game": "MIN @ PIT",
-"mu": 25.542391887672277,
-"q_under": 0.4753937007874015,
-"p_under": 0.5057640248102324,
-"ev": -0.012555951560974887,
-"bet_at": "+108",
-"alts": [
-{
-"line": 24.5,
-"bet_at": "+137"
-},
-{
-"line": 26.5,
-"bet_at": "-116"
-}
-],
-"key": "401893046:sav:8483703",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893045,
-"player_id": 8477498.0,
-"name": "Darnell Nurse",
-"market": "blk",
-"line": 1.5,
-"dec_under": 1.7142857142857144,
-"updated": "2027-01-01T23:10Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "SJS",
-"opp": "PHI",
-"game": "PHI @ SJS",
-"mu": 1.4548812411212269,
-"q_under": 0.5384615384615384,
-"p_under": 0.5744039199178284,
-"ev": -0.015307565855151362,
-"bet_at": "-121",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+321"
-},
-{
-"line": 2.5,
-"bet_at": "-331"
-}
-],
-"key": "401893045:blk:8477498",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893045,
-"player_id": 8479361.0,
-"name": "Joseph Woll",
-"market": "sav",
-"line": 23.5,
-"dec_under": 1.8695652173913042,
-"updated": "2027-01-01T23:05Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "PHI",
-"opp": "SJS",
-"game": "PHI @ SJS",
-"mu": 23.247214846626864,
-"q_under": 0.4951076320939335,
-"p_under": 0.5252277717978393,
-"ev": -0.018052426638822228,
-"bet_at": "-100",
-"alts": [
-{
-"line": 22.5,
-"bet_at": "+130"
-},
-{
-"line": 24.5,
-"bet_at": "-128"
-}
-],
-"key": "401893045:sav:8479361",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893042,
-"player_id": 8481020.0,
-"name": "Justus Annunen",
-"market": "sav",
-"line": 25.5,
-"dec_under": 1.9523809523809523,
-"updated": "2027-01-01T21:37Z",
-"start": "2027-01-01T19:00:00+00:00",
-"team": "NSH",
-"opp": "FLA",
-"game": "FLA @ NSH",
-"mu": 25.672781476513652,
-"q_under": 0.4753937007874015,
-"p_under": 0.5005678388731736,
-"ev": -0.022700886009518247,
-"bet_at": "+110",
-"alts": [
-{
-"line": 24.5,
-"bet_at": "+140"
-},
-{
-"line": 26.5,
-"bet_at": "-114"
-}
-],
-"key": "401893042:sav:8481020",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893043,
-"player_id": 8482123.0,
-"name": "Drew Commesso",
-"market": "sav",
-"line": 23.5,
-"dec_under": 1.8695652173913042,
-"updated": "2027-01-01T22:50Z",
-"start": "2027-01-01T20:00:00+00:00",
-"team": "CHI",
-"opp": "BOS",
-"game": "BOS @ CHI",
-"mu": 23.48008891236738,
-"q_under": 0.5,
-"p_under": 0.516821811940231,
-"ev": -0.033767916807394216,
-"bet_at": "+103",
-"alts": [
-{
-"line": 22.5,
-"bet_at": "+134"
-},
-{
-"line": 24.5,
-"bet_at": "-124"
-}
-],
-"key": "401893043:sav:8482123",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893046,
-"player_id": 8476463.0,
-"name": "Jonas Brodin",
-"market": "blk",
-"line": 1.5,
-"dec_under": 1.9090909090909092,
-"updated": "2027-01-01T23:11Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "MIN",
-"opp": "PIT",
-"game": "MIN @ PIT",
-"mu": 1.763105068814916,
-"q_under": 0.4852941176470589,
-"p_under": 0.5029105356889003,
-"ev": -0.03989806823028119,
-"bet_at": "+109",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+417"
-},
-{
-"line": 2.5,
-"bet_at": "-244"
-}
-],
-"key": "401893046:blk:8476463",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893046,
-"player_id": 8482661.0,
-"name": "Jesper Wallstedt",
-"market": "sav",
-"line": 22.5,
-"dec_under": 1.8,
-"updated": "2027-01-01T23:58Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "MIN",
-"opp": "PIT",
-"game": "MIN @ PIT",
-"mu": 22.29443710188788,
-"q_under": 0.5147058823529412,
-"p_under": 0.5303290362271175,
-"ev": -0.045407734791188537,
-"bet_at": "-102",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+129"
-},
-{
-"line": 23.5,
-"bet_at": "-132"
-}
-],
-"key": "401893046:sav:8482661",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893046,
-"player_id": 8474716.0,
-"name": "Jared Spurgeon",
-"market": "blk",
-"line": 1.5,
-"dec_under": 1.625,
-"updated": "2027-01-01T23:11Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "MIN",
-"opp": "PIT",
-"game": "MIN @ PIT",
-"mu": 1.4798583794079763,
-"q_under": 0.5695364238410596,
-"p_under": 0.5864581924835666,
-"ev": -0.04700543721420436,
-"bet_at": "-127",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+305"
-},
-{
-"line": 2.5,
-"bet_at": "-343"
-}
-],
-"key": "401893046:blk:8474716",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893046,
-"player_id": 8479398.0,
-"name": "Samuel Girard",
-"market": "blk",
-"line": 1.5,
-"dec_under": 1.6451612903225805,
-"updated": "2027-01-01T23:13Z",
-"start": "2027-01-01T23:00:00+00:00",
-"team": "PIT",
-"opp": "MIN",
-"game": "MIN @ PIT",
-"mu": 1.5330935836125357,
-"q_under": 0.5607235142118864,
-"p_under": 0.5740622287909398,
-"ev": -0.055575042956841014,
-"bet_at": "-121",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+319"
-},
-{
-"line": 2.5,
-"bet_at": "-325"
-}
-],
-"key": "401893046:blk:8479398",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893045,
-"player_id": 8477968.0,
-"name": "Alex Nedeljkovic",
-"market": "sav",
-"line": 22.5,
-"dec_under": 1.9523809523809523,
-"updated": "2027-01-01T21:56Z",
-"start": "2027-01-01T21:00:00+00:00",
-"team": "SJS",
-"opp": "PHI",
-"game": "PHI @ SJS",
-"mu": 23.04677520345795,
-"q_under": 0.4753937007874015,
-"p_under": 0.4828995181320168,
-"ev": -0.05719617888511008,
-"bet_at": "+117",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+154"
-},
-{
-"line": 23.5,
-"bet_at": "-110"
-}
-],
-"key": "401893045:sav:8477968",
-"started": true,
-"unclear": false
-},
-{
-"game_id": 401893042,
-"player_id": 8481033.0,
-"name": "Akira Schmid",
-"market": "sav",
-"line": 22.5,
-"dec_under": 1.9090909090909092,
-"updated": "2027-01-01T20:58Z",
-"start": "2027-01-01T19:00:00+00:00",
-"team": "FLA",
-"opp": "NSH",
-"game": "FLA @ NSH",
-"mu": 24.203668355401796,
-"q_under": 0.4898785425101214,
-"p_under": 0.4385755808970928,
-"ev": -0.16271934556009549,
-"bet_at": "+139",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+179"
-},
-{
-"line": 23.5,
-"bet_at": "+108"
-}
-],
-"key": "401893042:sav:8481033",
-"started": true,
-"unclear": false
-}
-],
+"props": [],
 "plays": [
 {
 "key": "401893046:blk:8481527",
