@@ -1,7 +1,7 @@
 {
-"updated": "2027-01-01T23:54-06:00",
+"updated": "2027-01-02T10:12-06:00",
 "today": "2027-01-02",
-"box_latest": "2026-12-31",
+"box_latest": "2027-01-01",
 "games_left": [
 "2027-01-02T18:00:00+00:00",
 "2027-01-02T20:30:00+00:00",
@@ -17,9 +17,7 @@
 "2027-01-03T03:00:00+00:00",
 "2027-01-03T03:00:00+00:00"
 ],
-"warnings": [
-"DraftKings hasn't posted saves or blocked-shot props yet."
-],
+"warnings": [],
 "unmatched": [],
 "top": 8,
 "rules": {
@@ -93,27 +91,27 @@
 "blk": {
 "live": false,
 "tracker": {
-"bets": 10,
-"w": 4,
-"l": 6,
-"units": -1.9142857142857141,
-"roi": -0.19142857142857142,
-"se": 0.3320813980422179
+"bets": 16,
+"w": 7,
+"l": 9,
+"units": -1.9235449735449741,
+"roi": -0.12022156084656088,
+"se": 0.25957833747587566
 },
 "close": {
-"bets": 10,
-"w": 4,
-"l": 6,
-"units": -1.9142857142857141,
-"roi": -0.19142857142857142,
-"se": 0.3320813980422179
+"bets": 16,
+"w": 7,
+"l": 9,
+"units": -1.9500000000000002,
+"roi": -0.12187500000000001,
+"se": 0.2592177475480729
 },
 "track_min": 50,
 "pooled": {
-"bets": 305,
-"roi": 0.08632323478764022,
-"se": 0.059402359957150486,
-"z": 1.4531953755694038
+"bets": 311,
+"roi": 0.08454299782802566,
+"se": 0.058801629405522284,
+"z": 1.4377662436015064
 },
 "z_min": 2.0,
 "base": {
@@ -155,28 +153,28 @@
 "start": "2027-01-02T18:00:00+00:00",
 "away": "MTL",
 "home": "FLA",
-"props": 0
+"props": 1
 },
 {
 "id": "401893047",
 "start": "2027-01-02T20:30:00+00:00",
 "away": "EDM",
 "home": "DET",
-"props": 0
+"props": 1
 },
 {
 "id": "401893049",
 "start": "2027-01-03T00:00:00+00:00",
 "away": "BUF",
 "home": "TBL",
-"props": 0
+"props": 1
 },
 {
 "id": "401893050",
 "start": "2027-01-03T00:00:00+00:00",
 "away": "OTT",
 "home": "WSH",
-"props": 0
+"props": 2
 },
 {
 "id": "401893051",
@@ -197,14 +195,14 @@
 "start": "2027-01-03T00:00:00+00:00",
 "away": "STL",
 "home": "MIN",
-"props": 0
+"props": 1
 },
 {
 "id": "401893054",
 "start": "2027-01-03T00:00:00+00:00",
 "away": "CGY",
 "home": "WPG",
-"props": 0
+"props": 1
 },
 {
 "id": "401893055",
@@ -242,7 +240,225 @@
 "props": 0
 }
 ],
-"props": [],
+"props": [
+{
+"game_id": 401893050,
+"player_id": 8480313.0,
+"name": "Logan Thompson",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.8,
+"updated": "2027-01-02T18:52Z",
+"start": "2027-01-03T00:00:00+00:00",
+"team": "WSH",
+"opp": "OTT",
+"game": "OTT @ WSH",
+"mu": 21.39653244278198,
+"q_under": 0.5147058823529412,
+"p_under": 0.5716445518372881,
+"ev": 0.028960193307118628,
+"bet_at": "-120",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+109"
+},
+{
+"line": 23.5,
+"bet_at": "-157"
+}
+],
+"key": "401893050:sav:8480313",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893049,
+"player_id": 8476883.0,
+"name": "Andrei Vasilevskiy",
+"market": "sav",
+"line": 23.5,
+"dec_under": 1.7692307692307692,
+"updated": "2027-01-02T19:01Z",
+"start": "2027-01-03T00:00:00+00:00",
+"team": "TBL",
+"opp": "BUF",
+"game": "BUF @ TBL",
+"mu": 22.9620979312795,
+"q_under": 0.5246062992125984,
+"p_under": 0.5477390963790635,
+"ev": -0.030923137175503095,
+"bet_at": "-109",
+"alts": [
+{
+"line": 22.5,
+"bet_at": "+119"
+},
+{
+"line": 24.5,
+"bet_at": "-140"
+}
+],
+"key": "401893049:sav:8476883",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893054,
+"player_id": 8482076.0,
+"name": "Nico Daws",
+"market": "sav",
+"line": 24.5,
+"dec_under": 1.7692307692307692,
+"updated": "2027-01-02T18:55Z",
+"start": "2027-01-03T00:00:00+00:00",
+"team": "WPG",
+"opp": "CGY",
+"game": "CGY @ WPG",
+"mu": 24.266762011227303,
+"q_under": 0.5246062992125984,
+"p_under": 0.5341319674075772,
+"ev": -0.05499728843274809,
+"bet_at": "-104",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+124"
+},
+{
+"line": 25.5,
+"bet_at": "-131"
+}
+],
+"key": "401893054:sav:8482076",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893050,
+"player_id": 8476999.0,
+"name": "Linus Ullmark",
+"market": "sav",
+"line": 24.5,
+"dec_under": 1.8333333333333335,
+"updated": "2027-01-02T18:47Z",
+"start": "2027-01-03T00:00:00+00:00",
+"team": "OTT",
+"opp": "WSH",
+"game": "OTT @ WSH",
+"mu": 24.719827329555212,
+"q_under": 0.5101214574898785,
+"p_under": 0.5103446277036513,
+"ev": -0.0643681825433059,
+"bet_at": "+106",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+136"
+},
+{
+"line": 25.5,
+"bet_at": "-120"
+}
+],
+"key": "401893050:sav:8476999",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893047,
+"player_id": 8485545.0,
+"name": "Michal Postava",
+"market": "sav",
+"line": 21.5,
+"dec_under": 1.9523809523809523,
+"updated": "2027-01-02T18:53Z",
+"start": "2027-01-02T20:30:00+00:00",
+"team": "DET",
+"opp": "EDM",
+"game": "EDM @ DET",
+"mu": 22.270964391230947,
+"q_under": 0.4753937007874015,
+"p_under": 0.4714069873536778,
+"ev": -0.07963397707139097,
+"bet_at": "+123",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+162"
+},
+{
+"line": 22.5,
+"bet_at": "-107"
+}
+],
+"key": "401893047:sav:8485545",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893048,
+"player_id": 8474593.0,
+"name": "Jacob Markstrom",
+"market": "sav",
+"line": 22.5,
+"dec_under": 1.9090909090909092,
+"updated": "2027-01-02T17:50Z",
+"start": "2027-01-02T18:00:00+00:00",
+"team": "FLA",
+"opp": "MTL",
+"game": "MTL @ FLA",
+"mu": 23.145531115542735,
+"q_under": 0.4852941176470589,
+"p_under": 0.48193858406539647,
+"ev": -0.07993543042060668,
+"bet_at": "+118",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+155"
+},
+{
+"line": 23.5,
+"bet_at": "-110"
+}
+],
+"key": "401893048:sav:8474593",
+"started": false,
+"unclear": false
+},
+{
+"game_id": 401893053,
+"player_id": 8479406.0,
+"name": "Filip Gustavsson",
+"market": "sav",
+"line": 21.5,
+"dec_under": 1.9090909090909092,
+"updated": "2027-01-02T17:57Z",
+"start": "2027-01-03T00:00:00+00:00",
+"team": "MIN",
+"opp": "STL",
+"game": "STL @ MIN",
+"mu": 22.312333979352793,
+"q_under": 0.4898785425101214,
+"p_under": 0.4745040539854388,
+"ev": -0.09412862420961675,
+"bet_at": "+121",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+160"
+},
+{
+"line": 22.5,
+"bet_at": "-108"
+}
+],
+"key": "401893053:sav:8479406",
+"started": false,
+"unclear": false
+}
+],
 "plays": [
 {
 "key": "401893046:blk:8481527",
@@ -276,7 +492,7 @@
 ],
 "updated": "2027-01-01T23:13Z"
 },
-"result": null,
+"result": "L",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -329,7 +545,11 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 2
+"rank": 2,
+"actual": 3.0,
+"profit": -1.0,
+"close_result": "L",
+"close_profit": -1.0
 },
 {
 "key": "401893044:blk:8478399",
@@ -364,7 +584,7 @@
 "updated": "2027-01-01T23:07Z",
 "ev_out": 0.03695667279082193
 },
-"result": null,
+"result": "W",
 "wait": [
 {
 "id": 8482684,
@@ -373,9 +593,9 @@
 }
 ],
 "locked": true,
-"close_ok": false,
-"status": "pending",
-"counted": null,
+"close_ok": true,
+"status": "play",
+"counted": true,
 "last": {
 "ts": "2027-01-01T14:51-06:00",
 "line": 1.5,
@@ -402,7 +622,35 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 5
+"rank": 5,
+"why": "Luke Hughes in, edge +5.3%",
+"bet": {
+"ts": "2027-01-01T14:51-06:00",
+"line": 1.5,
+"dec": 2.25,
+"price": "+125",
+"ev": 0.05283750540308163,
+"mu": 1.731042121750895,
+"p_under": 0.4679277801791474,
+"q_under": 0.4112149532710281,
+"bet_at": "+124",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+480"
+},
+{
+"line": 2.5,
+"bet_at": "-217"
+}
+],
+"updated": "2027-01-01T23:07Z",
+"ev_out": 0.036951104883448105
+},
+"actual": 1.0,
+"profit": 1.25,
+"close_result": "W",
+"close_profit": 1.25
 },
 {
 "key": "401893044:blk:8481605",
@@ -436,7 +684,7 @@
 ],
 "updated": "2027-01-01T23:08Z"
 },
-"result": null,
+"result": "L",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -489,7 +737,11 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 1
+"rank": 1,
+"actual": 2.0,
+"profit": -1.0,
+"close_result": "L",
+"close_profit": -1.0
 },
 {
 "key": "401893044:blk:8482178",
@@ -523,7 +775,7 @@
 ],
 "updated": "2027-01-01T23:08Z"
 },
-"result": null,
+"result": "W",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -576,7 +828,11 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 3
+"rank": 3,
+"actual": 1.0,
+"profit": 1.0,
+"close_result": "W",
+"close_profit": 1.0
 },
 {
 "key": "401893045:blk:8477499",
@@ -610,7 +866,7 @@
 ],
 "updated": "2027-01-01T23:10Z"
 },
-"result": null,
+"result": "W",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -663,7 +919,11 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 6
+"rank": 6,
+"actual": 0.0,
+"profit": 0.7407407407407407,
+"close_result": "W",
+"close_profit": 0.7142857142857144
 },
 {
 "key": "401893045:blk:8477948",
@@ -697,7 +957,7 @@
 ],
 "updated": "2027-01-01T23:10Z"
 },
-"result": null,
+"result": "L",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -750,7 +1010,11 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 4
+"rank": 4,
+"actual": 2.0,
+"profit": -1.0,
+"close_result": "L",
+"close_profit": -1.0
 },
 {
 "key": "401893040:sav:8479973",
@@ -2098,6 +2362,14 @@
 "units": -1.3285714285714287,
 "roi": -0.08857142857142858,
 "se": 0.262000312399098
+},
+"2027-01": {
+"bets": 6,
+"w": 3,
+"l": 3,
+"units": -0.0092592592592593,
+"roi": -0.0015432098765432167,
+"se": 0.4513381051943507
 }
 }
 }

@@ -1369,7 +1369,7 @@
 "updated": "2027-01-01T23:07Z",
 "ev_out": 0.03695667279082193
 },
-"result": null,
+"result": "W",
 "wait": [
 {
 "id": 8482684,
@@ -1378,9 +1378,9 @@
 }
 ],
 "locked": true,
-"close_ok": false,
-"status": "pending",
-"counted": null,
+"close_ok": true,
+"status": "play",
+"counted": true,
 "last": {
 "ts": "2027-01-01T14:51-06:00",
 "line": 1.5,
@@ -1407,7 +1407,35 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 5
+"rank": 5,
+"why": "Luke Hughes in, edge +5.3%",
+"bet": {
+"ts": "2027-01-01T14:51-06:00",
+"line": 1.5,
+"dec": 2.25,
+"price": "+125",
+"ev": 0.05283750540308163,
+"mu": 1.731042121750895,
+"p_under": 0.4679277801791474,
+"q_under": 0.4112149532710281,
+"bet_at": "+124",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+480"
+},
+{
+"line": 2.5,
+"bet_at": "-217"
+}
+],
+"updated": "2027-01-01T23:07Z",
+"ev_out": 0.036951104883448105
+},
+"actual": 1.0,
+"profit": 1.25,
+"close_result": "W",
+"close_profit": 1.25
 },
 "401893044:blk:8481605": {
 "key": "401893044:blk:8481605",
@@ -1441,7 +1469,7 @@
 ],
 "updated": "2027-01-01T23:08Z"
 },
-"result": null,
+"result": "L",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -1494,7 +1522,11 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 1
+"rank": 1,
+"actual": 2.0,
+"profit": -1.0,
+"close_result": "L",
+"close_profit": -1.0
 },
 "401893044:blk:8482178": {
 "key": "401893044:blk:8482178",
@@ -1528,7 +1560,7 @@
 ],
 "updated": "2027-01-01T23:08Z"
 },
-"result": null,
+"result": "W",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -1581,7 +1613,11 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 3
+"rank": 3,
+"actual": 1.0,
+"profit": 1.0,
+"close_result": "W",
+"close_profit": 1.0
 },
 "401893045:blk:8477499": {
 "key": "401893045:blk:8477499",
@@ -1615,7 +1651,7 @@
 ],
 "updated": "2027-01-01T23:10Z"
 },
-"result": null,
+"result": "W",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -1668,7 +1704,11 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 6
+"rank": 6,
+"actual": 0.0,
+"profit": 0.7407407407407407,
+"close_result": "W",
+"close_profit": 0.7142857142857144
 },
 "401893045:blk:8477948": {
 "key": "401893045:blk:8477948",
@@ -1702,7 +1742,7 @@
 ],
 "updated": "2027-01-01T23:10Z"
 },
-"result": null,
+"result": "L",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -1755,7 +1795,11 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 4
+"rank": 4,
+"actual": 2.0,
+"profit": -1.0,
+"close_result": "L",
+"close_profit": -1.0
 },
 "401893046:blk:8481527": {
 "key": "401893046:blk:8481527",
@@ -1789,7 +1833,7 @@
 ],
 "updated": "2027-01-01T23:13Z"
 },
-"result": null,
+"result": "L",
 "wait": [],
 "locked": true,
 "close_ok": true,
@@ -1842,6 +1886,10 @@
 "ok": true,
 "unclear": false,
 "self_q": false,
-"rank": 2
+"rank": 2,
+"actual": 3.0,
+"profit": -1.0,
+"close_result": "L",
+"close_profit": -1.0
 }
 }
